@@ -1,0 +1,33 @@
+{
+  "run_id": "2026-11-28-1951",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-28T19:51:19.284998+00:00",
+  "data_generated": "2026-11-28",
+  "owner_version_before": 386,
+  "owner_generation_before": 19,
+  "owner_version_after": 387,
+  "owner_generation_after": 20,
+  "matched": 2735,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 0,
+  "import_changes_by_field": {},
+  "import_chunk_count": 0,
+  "skipped": [],
+  "folded": [],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 19
+      }
+    }
+  ]
+}
