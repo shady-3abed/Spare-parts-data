@@ -1100,8 +1100,7 @@ HMI 6AV2123-2DB03-0AX0,60064385,,878013724,Kampf,2,0,5,,No Min,2,2
 HMI 6AV2124-0GC01-0AX0,60021801,,,,2,2,5,,No Min,2,2
 HMI 6AV6647-0AF11-3AX0,60174036,,,,1,0,,,No Min,1,1
 HMI MCGS TPC1061HN,60174035,,,,2,0,,,No Min,2,2
-HMI TPC1530Ni,60174034,,,,1,0,,,No Min,1,1
-HMI TPC1530Ni,,,,,1,0,,,No Min,1,1
+HMI TPC1530Ni,60174034,,,,2,0,,,No Min,2,2
 HMI TPC7022Ei,,,,,4,0,,,No Min,2,2
 Holder 3SU1500-0AA10-0AA0,60005899,,882100895,Kampf,10,0,8,,No Min,1,1
 Hood Size 19 20 003 1440,,,05007.02.0222,Compound,2,0,,,No Min,1,1
@@ -1901,8 +1900,7 @@ pressure transducer 401010/000-459-405-504-20-61/000,,,3S01419,Compound,1,0,,,No
 Pressure transducer CERABAR T PMC 131,60154857,,5022197,Compound,1,1,,,No Min,1,1
 Pressure Transducer DLF-1..0 A G1/4,60134957,,,,0,2,,,No Min,1,1
 "Pressure Transducer P26 0-5,0 kPa,4-20mA",,,35053061,W&H,9,,,,No Min,3,3
-Pressure Transmitter PT-124B-121-M14-152/460,60172152,,,,1,0,,,No Min,1,1
-Pressure Transmitter PT-124B-121-M14-152/460,,,,,1,0,,,No Min,1,1
+Pressure Transmitter PT-124B-121-M14-152/460,60172152,,,,2,0,,,No Min,2,2
 Pro 1/40 MK/1,,,35044713,W&H,1,,,,No Min,1,1
 PROFIBUS bus connector 6GK1500-0EA02,60056403,,,,1,0,10,,No Min,1,1
 "profibus connector PB-DP SUB-D M12 TERM PS, 1140640000",,,05008.08.0002,Compound,1,0,,,No Min,1,1
