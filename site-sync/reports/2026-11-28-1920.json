@@ -1,0 +1,1387 @@
+{
+  "run_id": "2026-11-28-1920",
+  "mode": "dry-run",
+  "generated_at_utc": "2026-11-28T19:20:17.605061+00:00",
+  "data_generated": "2026-11-28",
+  "owner_version_before": 384,
+  "owner_generation_before": 18,
+  "owner_version_after": null,
+  "owner_generation_after": null,
+  "matched": 2735,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 197,
+  "import_changes_by_field": {
+    "prNo": 177,
+    "machines": 3,
+    "successor": 17
+  },
+  "import_chunk_count": 1,
+  "skipped": [],
+  "folded": [
+    {
+      "keep": "Contactor 3RT2017-2BB41|35051022",
+      "absorb": "Contactor 3RT2017-2BB41|878012488",
+      "site_id": "810cdb1a-8683-5627-b385-2a085d617965"
+    },
+    {
+      "keep": "Contactor 3RT2017-2BB41|35051022",
+      "absorb": "Contactor 3RT2017-2BB41|",
+      "site_id": "810cdb1a-8683-5627-b385-2a085d617965"
+    }
+  ],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": false,
+  "errors": [],
+  "packet": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "024ef2fe-a496-5a8a-a565-598fc275e0c7",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "02f8e143-89cc-5273-9fd1-ce6e0a9e0dbe",
+            "field": "successor",
+            "before": null,
+            "after": "3SU1000-0AB20-0AA0"
+          },
+          {
+            "itemId": "041876f9-b724-5a90-ab2f-1008afcb45d1",
+            "field": "prNo",
+            "before": null,
+            "after": "12557977"
+          },
+          {
+            "itemId": "060199c8-3ddf-5f31-acf8-f20183d3c594",
+            "field": "prNo",
+            "before": null,
+            "after": "12272005"
+          },
+          {
+            "itemId": "067f4d4b-08d9-5fab-8c28-304a1d0ac2c9",
+            "field": "prNo",
+            "before": null,
+            "after": "12112896"
+          },
+          {
+            "itemId": "06e00079-f2f9-5ec7-830a-ce7de4d033f4",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "0796b8be-4184-5c9e-8e27-b547e63a15f6",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "090a12f1-1252-5a81-9b6f-b9f036ee73dd",
+            "field": "successor",
+            "before": null,
+            "after": "GL10-F4531S09"
+          },
+          {
+            "itemId": "09c663ce-a0f6-5981-beaf-52233bd982f3",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "0e1761f2-ee05-5f60-895c-3a69b41630ce",
+            "field": "prNo",
+            "before": null,
+            "after": "11851661"
+          },
+          {
+            "itemId": "0eb9d982-35cd-5ad2-af3b-da392937d251",
+            "field": "prNo",
+            "before": null,
+            "after": "12502037"
+          },
+          {
+            "itemId": "107739c9-360b-549a-a0c1-7bb4cf76a89c",
+            "field": "prNo",
+            "before": null,
+            "after": "12490763"
+          },
+          {
+            "itemId": "13d10d02-68d3-573a-adae-b18939260423",
+            "field": "prNo",
+            "before": null,
+            "after": "11720627"
+          },
+          {
+            "itemId": "15dfcb2c-254c-5a7f-8718-4a5617ef877a",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "1d192df7-1d5e-5368-a38a-accac755f60c",
+            "field": "prNo",
+            "before": null,
+            "after": "12502037"
+          },
+          {
+            "itemId": "20150148-10d9-507f-8422-456c18ab6537",
+            "field": "prNo",
+            "before": null,
+            "after": "12583844"
+          },
+          {
+            "itemId": "2051e1c5-81ad-5b50-a69d-1a0e1751e207",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "21c395b9-32a0-5260-8b1f-c5ffe6764fae",
+            "field": "successor",
+            "before": null,
+            "after": "FT328I.X3/4P"
+          },
+          {
+            "itemId": "21d05965-9b69-5b75-a54f-fa7eef6accff",
+            "field": "prNo",
+            "before": null,
+            "after": "11610177"
+          },
+          {
+            "itemId": "26896029-d916-5644-8b7d-335deedd8ae4",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "269ffddf-24a1-51ba-98d6-e62b47fde896",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "2795e506-1c6f-534d-8462-15b78d5c8222",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "28313942-a789-5591-a088-54ef50510f39",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "2869e70f-b7e4-5a84-8c65-7c977aed617f",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "28b8f885-c5f4-5ea9-8386-2fa3ff603693",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "2b10993e-94b8-5773-9e0c-3138e4dd6e9a",
+            "field": "prNo",
+            "before": null,
+            "after": "12227379"
+          },
+          {
+            "itemId": "2b5e1b7a-b6a7-5e21-98e8-764f36ec479c",
+            "field": "prNo",
+            "before": null,
+            "after": "11890171"
+          },
+          {
+            "itemId": "2c4ab98a-dfcb-5f15-a656-76b91f4c5f88",
+            "field": "prNo",
+            "before": null,
+            "after": "12568019"
+          },
+          {
+            "itemId": "2ec29214-ccd1-5a27-9728-40aa56d1a41b",
+            "field": "successor",
+            "before": null,
+            "after": "ABLS1A24031"
+          },
+          {
+            "itemId": "32d4ab11-4cad-592f-8ed2-351a69be0a7f",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "3302c494-25f2-5aa4-bf0f-bc3e0d77d5d6",
+            "field": "prNo",
+            "before": null,
+            "after": "12585515"
+          },
+          {
+            "itemId": "3329b89c-814a-5336-bde9-4bc31f24ac0d",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "334943e3-708c-59d7-9680-2c7b1e9d314c",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "362dab5a-56aa-5880-ba8d-69541998c675",
+            "field": "machines",
+            "before": [
+              {
+                "id": "Vista1",
+                "pcs": 8
+              },
+              {
+                "id": "Vista2",
+                "pcs": 8
+              },
+              {
+                "id": "Mira1",
+                "pcs": 8
+              },
+              {
+                "id": "Mira2",
+                "pcs": 8
+              }
+            ],
+            "after": [
+              {
+                "id": "Vista1",
+                "pcs": 8
+              },
+              {
+                "id": "Vista2",
+                "pcs": 0
+              },
+              {
+                "id": "Mira1",
+                "pcs": 0
+              },
+              {
+                "id": "Mira2",
+                "pcs": 0
+              }
+            ]
+          },
+          {
+            "itemId": "362dab5a-56aa-5880-ba8d-69541998c675",
+            "field": "prNo",
+            "before": null,
+            "after": "12592623"
+          },
+          {
+            "itemId": "36e8cc22-f5ae-5491-a529-f41fab2ea8a2",
+            "field": "prNo",
+            "before": null,
+            "after": "12363853"
+          },
+          {
+            "itemId": "36ffc09a-59b7-56c3-9dda-451b8459d0ad",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "3829fca9-7a48-5d83-baa0-55451ea5de0d",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "39313948-0eef-564a-bfaf-c65c9451486d",
+            "field": "successor",
+            "before": null,
+            "after": "3SK1111-1AB30"
+          },
+          {
+            "itemId": "39a4aac3-ec70-5acb-a62a-4dd8c830330c",
+            "field": "prNo",
+            "before": null,
+            "after": "12140772"
+          },
+          {
+            "itemId": "3b4ae6e2-6fc6-59ed-ba5f-5a5e6f413f4a",
+            "field": "prNo",
+            "before": null,
+            "after": "12562459"
+          },
+          {
+            "itemId": "3e4d4679-e4cb-5dee-bc51-a3621cfbc243",
+            "field": "successor",
+            "before": null,
+            "after": "LE55C/LG-200"
+          },
+          {
+            "itemId": "4100b813-00cb-552b-be73-ba89277ae9d3",
+            "field": "prNo",
+            "before": null,
+            "after": "12591142"
+          },
+          {
+            "itemId": "415d2619-b551-5854-a34f-c753ad6735be",
+            "field": "prNo",
+            "before": null,
+            "after": "12524452"
+          },
+          {
+            "itemId": "41709ac2-50b7-56aa-a1ca-b4373912d8c5",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "417607f4-2196-583a-9c9a-52c94c24dddc",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "417607f4-2196-583a-9c9a-52c94c24dddc",
+            "field": "successor",
+            "before": null,
+            "after": "WL9M4G-3P1132"
+          },
+          {
+            "itemId": "4246640f-cc4c-5d97-a7e9-419203be455e",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "45bd3636-c182-5416-9d3b-ec0b21dfbd02",
+            "field": "prNo",
+            "before": null,
+            "after": "11619269"
+          },
+          {
+            "itemId": "478f3f59-8dd1-5028-af59-fa4383fa2302",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "47d0d3f6-124a-5ddf-a84d-ba76784af036",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "48fb164a-e62c-5703-afe3-44e90da58bbb",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "49d172d2-8b17-5eba-a3d5-30b6b3200a72",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "4b3d109b-9eca-5b3a-9f15-8a546a46bc2e",
+            "field": "prNo",
+            "before": null,
+            "after": "11973799"
+          },
+          {
+            "itemId": "4bb13e4a-1592-561d-a137-b212096b0174",
+            "field": "prNo",
+            "before": null,
+            "after": "12556900"
+          },
+          {
+            "itemId": "4da0e8dd-5d74-54ba-b43c-2721e28996b5",
+            "field": "successor",
+            "before": null,
+            "after": "LS55C/8X-200"
+          },
+          {
+            "itemId": "502a0445-8da6-544f-a35f-3ebff4ba3e81",
+            "field": "prNo",
+            "before": null,
+            "after": "12583000"
+          },
+          {
+            "itemId": "50ff453d-1e47-537c-b96a-9e25a243840f",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "5434832e-6a1c-5ebc-8b46-30d9a1f4ba7c",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "58393067-0c51-55ce-9b7c-3cf5af4643bb",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "589a2cc5-a814-5a0f-a773-d0f97352256d",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "59cb8618-c4e6-5ee8-be67-986aa7da2a9e",
+            "field": "prNo",
+            "before": null,
+            "after": "11634505"
+          },
+          {
+            "itemId": "59eae923-bdc6-5c3c-8a92-136c7ca26166",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "5a32f43e-2715-59c3-a708-ba0142a2c3f1",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "5cbf4a91-1cdb-58a6-ad75-7ca391911565",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "5cd11824-dee7-552b-b7f1-eee26b1bca27",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "5e49c741-60e4-5ea1-b769-62e8cf968c1e",
+            "field": "successor",
+            "before": null,
+            "after": "3RT2016-1BB41"
+          },
+          {
+            "itemId": "5e741156-14c4-5e8b-8289-eb5c5817fd9d",
+            "field": "prNo",
+            "before": null,
+            "after": "12227379"
+          },
+          {
+            "itemId": "61052000-d97a-5af4-a37e-a5bb827e8ba1",
+            "field": "prNo",
+            "before": null,
+            "after": "12524452"
+          },
+          {
+            "itemId": "61273ac7-1e54-5518-836f-56c4dfb78480",
+            "field": "prNo",
+            "before": null,
+            "after": "11890171"
+          },
+          {
+            "itemId": "61480b5c-4d4a-50c1-9643-f164d7f35083",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "6279f88f-f922-5733-bd08-3cb31837b75b",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "63fa104c-f7bd-54bc-aa9f-c6bff582b090",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "66046782-94eb-5237-9049-fc11f923abae",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "66c1f458-da70-5bf0-81e2-1e7cfe16465f",
+            "field": "successor",
+            "before": null,
+            "after": "BIP CD2-T017-01-EB02"
+          },
+          {
+            "itemId": "68fe2c07-f24c-5ad1-a845-802b8151ad2d",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "693ffaa3-b4ee-556f-a942-12cdd1c241ed",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "6b9920cd-90ee-5ce3-8b7a-f68fa8044e6f",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "6c7fe25a-b784-5dfc-9b04-69abc67f03c1",
+            "field": "prNo",
+            "before": null,
+            "after": "11608423"
+          },
+          {
+            "itemId": "6da290f3-1884-51f5-8beb-9ae127c92cfc",
+            "field": "prNo",
+            "before": null,
+            "after": "12227379"
+          },
+          {
+            "itemId": "6f5cfb9e-b213-59ae-acfd-1c687dbc761f",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "73c29510-a5f3-519d-94fc-d16d781472bb",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "74ed2f50-e3d6-56aa-ab8b-5f1fd59ae4a2",
+            "field": "successor",
+            "before": null,
+            "after": "RLY3-EMSS100"
+          },
+          {
+            "itemId": "75c81639-561e-5b88-ae13-671a1244b42a",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "79875664-a79a-599b-842e-c558fde59c34",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "7cd8526f-241c-5b0d-bac8-0a69df6779d2",
+            "field": "prNo",
+            "before": null,
+            "after": "11612584"
+          },
+          {
+            "itemId": "7d13d186-3b2e-57cf-937b-2e9a3bf26bbc",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "8231d588-4cd8-5208-9879-ed57d6f1ab7a",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "82715e3f-7c98-5791-bdbc-37596884a342",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "82fa44a5-4e16-5c0a-bb00-16c098145cc4",
+            "field": "prNo",
+            "before": null,
+            "after": "12535844"
+          },
+          {
+            "itemId": "84bfc4c6-f092-5856-8055-c16d7c4aef4a",
+            "field": "prNo",
+            "before": null,
+            "after": "12591142"
+          },
+          {
+            "itemId": "84ff68c3-8de7-5e41-a7a5-31fa392dc0bb",
+            "field": "machines",
+            "before": [
+              {
+                "id": "PE01",
+                "pcs": 4
+              },
+              {
+                "id": "PE02",
+                "pcs": 2
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 3
+              },
+              {
+                "id": "Vista1",
+                "pcs": 5
+              },
+              {
+                "id": "Vista2",
+                "pcs": 5
+              },
+              {
+                "id": "Mira1",
+                "pcs": 5
+              },
+              {
+                "id": "Mira2",
+                "pcs": 5
+              },
+              {
+                "id": "Novo",
+                "pcs": 0
+              }
+            ],
+            "after": [
+              {
+                "id": "PE01",
+                "pcs": 0
+              },
+              {
+                "id": "PE02",
+                "pcs": 2
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 0
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 0
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 0
+              },
+              {
+                "id": "Vista1",
+                "pcs": 0
+              },
+              {
+                "id": "Vista2",
+                "pcs": 0
+              },
+              {
+                "id": "Mira1",
+                "pcs": 0
+              },
+              {
+                "id": "Mira2",
+                "pcs": 0
+              },
+              {
+                "id": "Novo",
+                "pcs": 0
+              }
+            ]
+          },
+          {
+            "itemId": "85f6008f-cbe7-59bc-9666-1432c1222a66",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "870a56f6-74a3-5271-8fb5-61903c727b64",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "88096149-da96-5f71-be41-2ef3e3daaec7",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "88d74a5f-d36a-59b4-8142-7c2bb2550a40",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "88e4f1f4-d6b1-5354-b6dc-5423c8597794",
+            "field": "prNo",
+            "before": null,
+            "after": "12508288"
+          },
+          {
+            "itemId": "8a60a86a-6db4-5e17-ad71-b5c36acaf809",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "8a79188e-6bbe-5a28-b323-c01bfd08f795",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "8b05e775-91fa-5395-b77c-44e922c8d5a3",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "8b564022-e41b-562b-b994-3a1d47939f86",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "8be73085-8651-5d06-a376-0c0339b6176d",
+            "field": "successor",
+            "before": null,
+            "after": "3SU1001-0AB30-0AA0"
+          },
+          {
+            "itemId": "90d774f4-3de2-5519-b076-12c84c5b6df1",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "91324b9d-b29e-5651-a8a4-451e3f3a5c15",
+            "field": "prNo",
+            "before": null,
+            "after": "12272005"
+          },
+          {
+            "itemId": "91362543-7b6d-511c-b421-eb922cfb1072",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "9290066a-a5cb-5727-8e79-fd20c92df59b",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "9408e138-2dee-5ea3-9969-65b827c9b64a",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "956cf4de-c6a5-58cb-96a3-b1b551b4b4dc",
+            "field": "prNo",
+            "before": null,
+            "after": "11612553"
+          },
+          {
+            "itemId": "960883d8-b9e2-5d76-a3c3-3768e3cc7368",
+            "field": "successor",
+            "before": null,
+            "after": "3SK1112-1BB40"
+          },
+          {
+            "itemId": "98c34654-13e8-5c87-a635-f5a3ee899da3",
+            "field": "prNo",
+            "before": null,
+            "after": "12570152"
+          },
+          {
+            "itemId": "98d9cc08-72ce-59bd-85eb-86be457e7bc6",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "98f7b718-d1c5-5d11-8ab8-d2f46ae156c1",
+            "field": "prNo",
+            "before": null,
+            "after": "12057363"
+          },
+          {
+            "itemId": "9a1cabba-7201-5660-9b2e-6b8c724ad3b5",
+            "field": "prNo",
+            "before": null,
+            "after": "11612554"
+          },
+          {
+            "itemId": "9a2a0d0c-1238-5191-ab14-b6ff30e159a9",
+            "field": "prNo",
+            "before": null,
+            "after": "12556995"
+          },
+          {
+            "itemId": "9b0b3001-00e3-53af-83d1-70560a213417",
+            "field": "prNo",
+            "before": null,
+            "after": "12057363"
+          },
+          {
+            "itemId": "9b26be57-72d4-555b-95cf-d5087e1a9e3e",
+            "field": "prNo",
+            "before": null,
+            "after": "12583842"
+          },
+          {
+            "itemId": "9ba73359-34e2-5484-b407-b01c21b90bab",
+            "field": "prNo",
+            "before": null,
+            "after": "12112896"
+          },
+          {
+            "itemId": "9ced4026-b461-5276-9bef-96f864f480be",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "9e6c3497-368b-57d1-8fde-f799eb07ae4f",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "9fbb719c-43fe-5568-825c-49eb857ea221",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "a06e35c1-55a5-5178-bc83-0a384fac17cc",
+            "field": "prNo",
+            "before": null,
+            "after": "11612553"
+          },
+          {
+            "itemId": "a076d7d6-eac7-5d3c-aa17-f11db095d723",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "a0b4bbca-8838-5bf5-88da-b7ce7b51f1c9",
+            "field": "prNo",
+            "before": null,
+            "after": "12112896"
+          },
+          {
+            "itemId": "a1847127-f0c9-52a3-911e-2fc260f30d98",
+            "field": "prNo",
+            "before": null,
+            "after": "11890171"
+          },
+          {
+            "itemId": "a28db697-6154-5d93-a240-fcdaed0aca08",
+            "field": "prNo",
+            "before": null,
+            "after": "12112896"
+          },
+          {
+            "itemId": "a35d05af-7216-572d-8fc1-0b6e0eecafc1",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "a3d1f09c-5aa5-5dbf-879f-b1732d4daa2e",
+            "field": "prNo",
+            "before": null,
+            "after": "12583842"
+          },
+          {
+            "itemId": "a4c3ac92-4425-572c-b934-a5cc7e4ee25d",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "a9c1a0c2-fc24-5b0e-b40d-e396d7eb566f",
+            "field": "prNo",
+            "before": null,
+            "after": "11965746"
+          },
+          {
+            "itemId": "aa3a119f-838c-5ebf-9880-ee7fa89e5e09",
+            "field": "prNo",
+            "before": null,
+            "after": "12563873"
+          },
+          {
+            "itemId": "aa57c4e2-46f7-5660-b1dd-fb8be580af49",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "b2a45853-fa3c-5e87-a7bf-824570e542be",
+            "field": "prNo",
+            "before": null,
+            "after": "2000014495"
+          },
+          {
+            "itemId": "b4d5d219-b6f9-5b18-98f1-1a5331cc68bd",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "b69213c7-cdfb-5c70-ba58-e10bc906a19c",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "b6a9d81a-28d4-5a19-8c48-0dec11e50a12",
+            "field": "prNo",
+            "before": null,
+            "after": "12447678"
+          },
+          {
+            "itemId": "b706a05e-b081-56a9-8e1e-0c68846f85e1",
+            "field": "prNo",
+            "before": null,
+            "after": "12057363"
+          },
+          {
+            "itemId": "b7a5b766-f18a-5140-bae3-dcf69dcde312",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "b8bacac0-80fb-566c-a368-3114868a806a",
+            "field": "prNo",
+            "before": null,
+            "after": "12525217"
+          },
+          {
+            "itemId": "b98953e3-decc-5623-bde6-78b848ac1905",
+            "field": "prNo",
+            "before": null,
+            "after": "12568019"
+          },
+          {
+            "itemId": "ba3f3557-c627-5d92-bc45-ba290baac58a",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "bb52aaf4-15e5-5524-b365-aa408eaa6d65",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "bb7e4bd6-9314-52a8-94e9-1560cb8aedae",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "bdab222b-010d-54a3-a977-34a72ced8e7c",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "bddb8ce6-b60a-5cb4-a0ac-66ccf9d65b36",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "c09f450c-31a2-54db-80a6-c8da542045f0",
+            "field": "prNo",
+            "before": null,
+            "after": "12503706"
+          },
+          {
+            "itemId": "c22d9ab2-491c-52cf-864a-8f088ad9c8bd",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "c3ce8bfe-121d-58a5-ac60-51a8796c2cde",
+            "field": "successor",
+            "before": null,
+            "after": "3UG5616-1CR20"
+          },
+          {
+            "itemId": "c3e11991-b188-53c4-b325-de5001d6d690",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "c4e813b1-7cae-5e86-a106-92fb882dd573",
+            "field": "prNo",
+            "before": null,
+            "after": "12508288"
+          },
+          {
+            "itemId": "c97eddf4-e590-5c48-91d9-c4d655133cbc",
+            "field": "prNo",
+            "before": null,
+            "after": "12508288"
+          },
+          {
+            "itemId": "ca73cc50-b0ee-553b-86ee-ba2010e0ebc2",
+            "field": "prNo",
+            "before": null,
+            "after": "12584320"
+          },
+          {
+            "itemId": "cbc9dd12-ff72-5521-862b-400a1ff31d50",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "cce19a56-4a11-5988-866f-ea4371f980b4",
+            "field": "prNo",
+            "before": null,
+            "after": "11851661"
+          },
+          {
+            "itemId": "cde5e972-795b-5550-bf66-c5027d212b1a",
+            "field": "prNo",
+            "before": null,
+            "after": "11851661"
+          },
+          {
+            "itemId": "cdf9020f-62ac-5ade-87c2-665eac73e654",
+            "field": "prNo",
+            "before": null,
+            "after": "11720627"
+          },
+          {
+            "itemId": "ce259fdd-7cbf-5ed8-b518-6434f5fc4cc9",
+            "field": "prNo",
+            "before": null,
+            "after": "11932606"
+          },
+          {
+            "itemId": "d2916753-c13a-51b2-ad9e-808cb1cf8768",
+            "field": "successor",
+            "before": null,
+            "after": "3SU1002-2BM60-0AA0"
+          },
+          {
+            "itemId": "d5dfc1ea-a8c5-54b0-9b6f-06e09a4dab6c",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "d6139a12-551c-5e45-9fa8-c5abae736f86",
+            "field": "prNo",
+            "before": null,
+            "after": "12501998"
+          },
+          {
+            "itemId": "d657d214-8c40-536a-a42a-f5c901690704",
+            "field": "prNo",
+            "before": null,
+            "after": "11881688"
+          },
+          {
+            "itemId": "d66fa333-a8f1-5f3f-85ff-3a6e23002571",
+            "field": "prNo",
+            "before": null,
+            "after": "12557977"
+          },
+          {
+            "itemId": "d8b0aad5-efcc-5c1b-bde2-713ebb89856d",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "de9033f9-25b2-5a71-b14d-f24c0b92bf78",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "df25a71a-67cd-5a4c-97b2-ec1a442bf6c7",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "df8df171-3de9-59d8-bf05-608582623686",
+            "field": "prNo",
+            "before": null,
+            "after": "12591142"
+          },
+          {
+            "itemId": "dff07688-dd7c-5dad-b5af-013a12294438",
+            "field": "prNo",
+            "before": null,
+            "after": "12524452"
+          },
+          {
+            "itemId": "e190c109-a0e3-5efb-8f1f-b30608687b8e",
+            "field": "prNo",
+            "before": null,
+            "after": "11890171"
+          },
+          {
+            "itemId": "e1c142b2-059f-5c69-8f79-752ea8b0c4d0",
+            "field": "prNo",
+            "before": null,
+            "after": "12447554"
+          },
+          {
+            "itemId": "e2079faf-53d0-52f1-b0ef-d3d457b80846",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "e2f7a796-99f2-55a7-8247-5af104964cef",
+            "field": "prNo",
+            "before": null,
+            "after": "11932633"
+          },
+          {
+            "itemId": "e3225edc-488d-5e24-a9ea-cefbb003af3f",
+            "field": "prNo",
+            "before": null,
+            "after": "12558277"
+          },
+          {
+            "itemId": "e4dbccd1-299b-5abb-befa-0f1cdc5d5f91",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "e6aaa11b-309f-5e7c-a481-1b7bf7b6397f",
+            "field": "successor",
+            "before": null,
+            "after": "P1NH302"
+          },
+          {
+            "itemId": "e7f47ffc-c156-53ff-90c4-434b9c92de51",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "e8f16d5f-17fa-5102-9698-da1e7372140b",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "e9946f9b-5d25-5e4e-87dd-0a0437483f06",
+            "field": "prNo",
+            "before": null,
+            "after": "12503103"
+          },
+          {
+            "itemId": "e9b040f2-cb80-5e74-85d1-b7c6d7b1cb56",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "ea620222-ec5a-51db-b960-6c65b2123de9",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "edca6726-26ac-5379-b8ca-caf1e944d8d3",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "edce5386-31a9-5361-bfb1-1d8390774b54",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "ee30569e-bc82-5797-8379-11af2e8d8c63",
+            "field": "successor",
+            "before": null,
+            "after": "GTB6-P4231"
+          },
+          {
+            "itemId": "ee70e247-7655-56a4-bad1-70c50c4bf1d3",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "ee78196f-965a-546c-b18f-ef51885a04f7",
+            "field": "machines",
+            "before": [
+              {
+                "id": "Vista1",
+                "pcs": 2
+              },
+              {
+                "id": "Vista2",
+                "pcs": 2
+              },
+              {
+                "id": "Mira1",
+                "pcs": 2
+              },
+              {
+                "id": "Mira2",
+                "pcs": 2
+              }
+            ],
+            "after": [
+              {
+                "id": "Vista1",
+                "pcs": 2
+              },
+              {
+                "id": "Vista2",
+                "pcs": 0
+              },
+              {
+                "id": "Mira1",
+                "pcs": 0
+              },
+              {
+                "id": "Mira2",
+                "pcs": 0
+              }
+            ]
+          },
+          {
+            "itemId": "ee78196f-965a-546c-b18f-ef51885a04f7",
+            "field": "prNo",
+            "before": null,
+            "after": "12592623"
+          },
+          {
+            "itemId": "eecf6010-a3c9-5e13-9645-a9acead2fbe6",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "f1021074-1550-556d-a77c-ae5b91f4ea81",
+            "field": "prNo",
+            "before": null,
+            "after": "12501998"
+          },
+          {
+            "itemId": "f10494b5-ad65-59df-85d7-b07694bd980b",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "f1408387-e240-55c5-8a82-11196514b756",
+            "field": "prNo",
+            "before": null,
+            "after": "12503103"
+          },
+          {
+            "itemId": "f1a552f0-679f-58ef-b211-72c4ed1eab8f",
+            "field": "prNo",
+            "before": null,
+            "after": "11612553"
+          },
+          {
+            "itemId": "f2350b9a-5028-5577-a967-52c2b537d2b6",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "f276cfd4-efd2-5c54-90f0-faad4ce69ecf",
+            "field": "prNo",
+            "before": null,
+            "after": "12557080"
+          },
+          {
+            "itemId": "f49f1c29-8212-5770-8087-66d4c82dc9b1",
+            "field": "prNo",
+            "before": null,
+            "after": "12068161"
+          },
+          {
+            "itemId": "f5bac95c-259b-5c82-abaa-fce7a4d777f6",
+            "field": "prNo",
+            "before": null,
+            "after": "12515438"
+          },
+          {
+            "itemId": "f6209735-5911-521a-895b-061bc761cb9f",
+            "field": "prNo",
+            "before": null,
+            "after": "12591142"
+          },
+          {
+            "itemId": "f92a2e9a-8d61-5a95-928c-1332ce2cb36b",
+            "field": "prNo",
+            "before": null,
+            "after": "11710164"
+          },
+          {
+            "itemId": "fc513b1c-17ad-5238-9eed-6da8973a1ddd",
+            "field": "prNo",
+            "before": null,
+            "after": "12556997"
+          },
+          {
+            "itemId": "ff88f483-163f-5e33-af39-61218ee39c65",
+            "field": "prNo",
+            "before": null,
+            "after": "12249614"
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 18
+      }
+    }
+  ]
+}
