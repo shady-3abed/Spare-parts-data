@@ -1158,6 +1158,54 @@ def packet_for_plan(plan):
     return cmds
 
 
+def persist_mapping(out_dir, mapping, desired, plan, include_adds):
+    """Persist mapping.json to the out-dir.
+
+    The confirmed matches from this run (desired items with a site_id)
+    plus the previously recorded mapping. In --apply mode the items
+    just added are included too (they now exist on the site); in
+    --dry-run they are NOT (their ids are only planned, the site items
+    do not exist yet). Keys that no longer exist in the desired catalog
+    are pruned. Written on EVERY run, even when nothing changed: the
+    workflow commits this file on every run and the next run reads it.
+    """
+    new_mapping = dict(mapping)
+    by_key = {d['key']: d for d in desired}
+    for key, m in ((k, v) for k, v in
+                   [(d['key'], d.get('site_id')) for d in desired
+                    if d.get('site_id')]):
+        new_mapping[key] = m
+    if include_adds:
+        for a in plan['adds']:
+            new_mapping[a['key']] = a['item']['id']
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / 'mapping.json').write_text(json.dumps(
+        {'version': 1,
+         'updated': datetime.now(timezone.utc).isoformat(),
+         'items': {k: {'siteId': v,
+                       'name': by_key[k]['name']} for k, v in
+                   sorted(new_mapping.items()) if k in by_key}},
+        ensure_ascii=False, indent=2), encoding='utf-8')
+    log(f'mapping.json updated ({len(new_mapping)} entries)')
+
+
+def persist_resolutions(out_dir, resolutions):
+    """Persist resolutions.json to the out-dir, unchanged.
+
+    Resolutions are Adora's recorded decisions (skip / sum / explicit
+    site id); the script never invents them, but it must write the file
+    back on EVERY run — even empty — so the file exists for the workflow
+    to commit and for the next run to read.
+    """
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / 'resolutions.json').write_text(
+        json.dumps(dict(resolutions), ensure_ascii=False, indent=2),
+        encoding='utf-8')
+    log(f'resolutions.json persisted ({len(resolutions)} entries)')
+
+
 def write_reports(out_dir, plan, run_id, mode, version_before,
                   generation_before, version_after=None,
                   generation_after=None, errors=None):
@@ -1488,6 +1536,13 @@ def main(argv=None):
         report = write_reports(args.out_dir, plan, run_id, mode,
                                version_before, generation_before,
                                errors=errors)
+        # Persist the state files on EVERY run, dry-run included: the
+        # workflow commits mapping.json on every run, and the next run
+        # reads it. (Planned adds are NOT persisted in dry-run — their
+        # site items do not exist yet.)
+        persist_mapping(args.out_dir, mapping, desired, plan,
+                        include_adds=False)
+        persist_resolutions(args.out_dir, resolutions)
         print(f'dry-run complete (no writes). Report: {report}')
         print(f"matched {plan['matched']} | new {plan['new']} | skipped "
               f"{len(plan['skipped'])} | import changes "
@@ -1517,25 +1572,10 @@ def main(argv=None):
     if errors:
         print('ERRORS:', *errors, sep='\n  - ', file=sys.stderr)
         return 2
-    # Update mapping.json with the new/confirmed matches (apply only).
-    mapping_path = Path(DEFAULT_MAPPING)
-    new_mapping = dict(mapping)
-    by_key = {d['key']: d for d in desired}
-    for key, m in ((k, v) for k, v in
-                   [(d['key'], d.get('site_id')) for d in desired
-                    if d.get('site_id')]):
-        new_mapping[key] = m
-    for a in plan['adds']:
-        new_mapping[a['key']] = a['item']['id']
-    mapping_path.parent.mkdir(parents=True, exist_ok=True)
-    mapping_path.write_text(json.dumps(
-        {'version': 1,
-         'updated': datetime.now(timezone.utc).isoformat(),
-         'items': {k: {'siteId': v,
-                       'name': by_key[k]['name']} for k, v in
-                   sorted(new_mapping.items()) if k in by_key}},
-        ensure_ascii=False, indent=2), encoding='utf-8')
-    log(f'mapping.json updated ({len(new_mapping)} entries)')
+    # Persist the confirmed mapping (incl. the items just added) and the
+    # resolutions, so the next run starts from them.
+    persist_mapping(args.out_dir, mapping, desired, plan, include_adds=True)
+    persist_resolutions(args.out_dir, resolutions)
     return 0
 
 
