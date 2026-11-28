@@ -5,11 +5,12 @@
 #      — فهو لا يعتمد على توقيت الـ workflow الخاص بالبيانات.
 #   2. يشغّل scripts/sync_site.py لمقارنة كتالوج الورك بوك بمسودة الموقع
 #      (Supabase) وكتابة الفروق.
-#   3. في وضع dry-run (الافتراضي، وعند أي push على workbook/): لا يكتب
+#   3. في وضع apply (عند أي push على workbook/، أو تشغيل يدوي بوضع
+#      apply): ينفّذ الإضافات والتعديلات أمراً أمراً، وينشر فقط لو كان
+#      التشغيل نظيفاً (لا متخطاة ولا أخطاء). نسخة owner-state الاحتياطية
+#      تُؤخذ أولاً وتُرفع كـ workflow artifact قبل أي كتابة.
+#   4. في وضع dry-run (تشغيل يدوي فقط من تبويب Actions): لا يكتب
 #      شيئاً في Supabase — يكتب تقريراً فقط في site-sync/reports/.
-#   4. في وضع apply (تشغيل يدوي فقط من تبويب Actions): ينفّذ الإضافات
-#      والتعديلات أمراً أمراً، وينشر فقط لو كان التشغيل نظيفاً (لا متخطاة
-#      ولا أخطاء).
 #
 # المصادقة: مستخدم Supabase مخصّص للمزامنة. بريده وكلمة مروره في
 # GitHub Secrets باسم SUPABASE_SYNC_EMAIL و SUPABASE_SYNC_PASSWORD
@@ -67,12 +68,12 @@ jobs:
       - name: Regenerate website_data.json from the workbook
         run: python scripts/build_data.py
 
-      - name: Run site sync (dry-run on push, apply only on manual dispatch)
+      - name: Run site sync (apply on push and on manual apply; dry-run only on manual dispatch)
         env:
           SUPABASE_SYNC_EMAIL: ${{ secrets.SUPABASE_SYNC_EMAIL }}
           SUPABASE_SYNC_PASSWORD: ${{ secrets.SUPABASE_SYNC_PASSWORD }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "apply" ]; then
+          if ([ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "apply" ]) || [ "${{ github.event_name }}" = "push" ]; then
             python scripts/sync_site.py --apply --out-dir site-sync
           else
             python scripts/sync_site.py --dry-run --out-dir site-sync
