@@ -1,0 +1,97 @@
+# مزامنة بيانات موقع المخزن (Cloudflare Pages + Supabase) من الورك بوك
+# ---------------------------------------------------------------------------
+# ماذا يفعل:
+#   1. يولّد website_data.json من جديد من الورك بوك (scripts/build_data.py)
+#      — فهو لا يعتمد على توقيت الـ workflow الخاص بالبيانات.
+#   2. يشغّل scripts/sync_site.py لمقارنة كتالوج الورك بوك بمسودة الموقع
+#      (Supabase) وكتابة الفروق.
+#   3. في وضع dry-run (الافتراضي، وعند أي push على workbook/): لا يكتب
+#      شيئاً في Supabase — يكتب تقريراً فقط في site-sync/reports/.
+#   4. في وضع apply (تشغيل يدوي فقط من تبويب Actions): ينفّذ الإضافات
+#      والتعديلات أمراً أمراً، وينشر فقط لو كان التشغيل نظيفاً (لا متخطاة
+#      ولا أخطاء).
+#
+# المصادقة: مستخدم Supabase مخصّص للمزامنة. بريده وكلمة مروره في
+# GitHub Secrets باسم SUPABASE_SYNC_EMAIL و SUPABASE_SYNC_PASSWORD
+# (أُنشئا بواسطة عادل/أدورا). لا تضع أي كلمة مرور في هذا الملف أبداً.
+#
+# ملاحظة أمان: نسخة owner-state الاحتياطية (site-sync/last-owner-backup.json)
+# تحتوي بيانات داخلية (سجل التدقيق، المشتريات، الطلبات، الحركات) — لذلك
+# تُرفع كـ workflow artifact فقط ولا تُحفظ أبداً في المستودع العام.
+# الـ commit يحفظ فقط site-sync/reports/ و site-sync/mapping.json.
+#
+# التثبيت: هذا الملف لا يمكن دفعه عبر الـ API — الصقه بنفسك في
+# .github/workflows/sync-site.yml من واجهة GitHub (Add file → Create new
+# file)، ثم احفظ. سيظهر الـ workflow في تبويب Actions بعد أول push.
+
+name: Sync site data
+
+on:
+  push:
+    paths:
+      - 'workbook/**'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry-run (تقرير فقط، لا كتابة) أو apply (تنفيذ + نشر لو نظيف)'
+        required: true
+        default: 'dry-run'
+        type: choice
+        options:
+          - dry-run
+          - apply
+
+permissions:
+  contents: write
+
+# تشغيل مزامنة واحدة فقط في كل مرة — اثنان معاً قد يتصارعان على إصدار المسودة.
+concurrency:
+  group: sync-site
+  cancel-in-progress: false
+
+jobs:
+  sync-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install openpyxl pandas
+
+      - name: Regenerate website_data.json from the workbook
+        run: python scripts/build_data.py
+
+      - name: Run site sync (dry-run on push, apply only on manual dispatch)
+        env:
+          SUPABASE_SYNC_EMAIL: ${{ secrets.SUPABASE_SYNC_EMAIL }}
+          SUPABASE_SYNC_PASSWORD: ${{ secrets.SUPABASE_SYNC_PASSWORD }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "apply" ]; then
+            python scripts/sync_site.py --apply --out-dir site-sync
+          else
+            python scripts/sync_site.py --dry-run --out-dir site-sync
+          fi
+
+      # نسخة owner-state الاحتياطية: artifact فقط، لا تُحفظ في المستودع.
+      - name: Upload owner-state backup (apply runs only)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: owner-backup-${{ github.run_number }}
+          path: site-sync/last-owner-backup.json
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Commit sync reports and mapping
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add site-sync/reports/ site-sync/mapping.json
+          git diff --cached --quiet || git commit -m "Site sync report (${{ github.event_name }} #${{ github.run_number }})"
+          git push
