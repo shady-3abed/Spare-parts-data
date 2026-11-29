@@ -1,0 +1,48 @@
+{
+  "run_id": "2026-11-29-1728",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-29T17:28:51.235320+00:00",
+  "data_generated": "2026-11-29",
+  "owner_version_before": 398,
+  "owner_generation_before": 27,
+  "owner_version_after": 400,
+  "owner_generation_after": 28,
+  "matched": 2735,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 1,
+  "import_changes_by_field": {
+    "stock": 1
+  },
+  "import_chunk_count": 1,
+  "skipped": [],
+  "folded": [],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "bef4346b-a8af-54bf-aaae-e57466828cb4",
+            "field": "stock",
+            "before": 7,
+            "after": 5
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 27
+      }
+    }
+  ]
+}

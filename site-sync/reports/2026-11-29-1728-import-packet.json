@@ -1,0 +1,26 @@
+{
+  "run_id": "2026-11-29-1728",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-29T17:28:51.235320+00:00",
+  "commands": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "bef4346b-a8af-54bf-aaae-e57466828cb4",
+            "field": "stock",
+            "before": 7,
+            "after": 5
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 27
+      }
+    }
+  ]
+}
