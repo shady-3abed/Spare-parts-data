@@ -1,0 +1,44 @@
+{
+  "run_id": "2026-11-29-0951",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-29T09:52:03.878716+00:00",
+  "data_generated": "2026-11-29",
+  "owner_version_before": 391,
+  "owner_generation_before": 22,
+  "owner_version_after": 392,
+  "owner_generation_after": 23,
+  "matched": 2735,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 0,
+  "import_changes_by_field": {},
+  "import_chunk_count": 0,
+  "skipped": [],
+  "folded": [
+    {
+      "keep": "60174034",
+      "absorb": "HMI TPC1530Ni|",
+      "site_id": "c0dbd337-a45f-5807-9b29-74885447204e"
+    },
+    {
+      "keep": "60172152",
+      "absorb": "Pressure Transmitter PT-124B-121-M14-152/460|",
+      "site_id": "764f395f-ba9e-522b-bde4-db058d994bd1"
+    }
+  ],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 22
+      }
+    }
+  ]
+}
