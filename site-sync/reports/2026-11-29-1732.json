@@ -1,0 +1,39 @@
+{
+  "run_id": "2026-11-29-1732",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-29T17:33:01.942535+00:00",
+  "data_generated": "2026-11-29",
+  "owner_version_before": 400,
+  "owner_generation_before": 28,
+  "owner_version_after": 401,
+  "owner_generation_after": 29,
+  "matched": 2735,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 0,
+  "import_changes_by_field": {},
+  "import_chunk_count": 0,
+  "skipped": [],
+  "folded": [
+    {
+      "keep": "Contactor 3RT2017-2BB41|35051022",
+      "absorb": "Contactor 3RT2017-2BB41|",
+      "site_id": "810cdb1a-8683-5627-b385-2a085d617965"
+    }
+  ],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 28
+      }
+    }
+  ]
+}

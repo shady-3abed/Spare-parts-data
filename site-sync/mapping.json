@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T17:28:51.237522+00:00",
+  "updated": "2026-11-29T17:33:01.944559+00:00",
   "items": {
     "3 SB 3420 - 0B|35005573": {
       "siteId": "e586fd80-c867-5247-bb84-047bcaaef0c4",
@@ -6577,6 +6577,10 @@
     "Contactor 3RT2017-1AP01|878012492": {
       "siteId": "13e40431-c201-57f0-80c1-337c89a071b5",
       "name": "Contactor 3RT2017-1AP01"
+    },
+    "Contactor 3RT2017-2BB41|": {
+      "siteId": "810cdb1a-8683-5627-b385-2a085d617965",
+      "name": "Contactor 3RT2017-2BB41"
     },
     "Contactor 3RT2017-2BB41|35051022": {
       "siteId": "810cdb1a-8683-5627-b385-2a085d617965",
