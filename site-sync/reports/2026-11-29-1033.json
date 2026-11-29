@@ -1,0 +1,50 @@
+{
+  "run_id": "2026-11-29-1033",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-29T10:33:30.753142+00:00",
+  "data_generated": "2026-11-29",
+  "owner_version_before": 393,
+  "owner_generation_before": 24,
+  "owner_version_after": 395,
+  "owner_generation_after": 25,
+  "matched": 2735,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 1,
+  "import_changes_by_field": {
+    "newSap": 1
+  },
+  "import_chunk_count": 1,
+  "skipped": [],
+  "folded": [],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "62a41f4a-3a46-4cbf-961c-99b250b5930b",
+            "field": "newSap",
+            "before": [],
+            "after": [
+              "60148289"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 24
+      }
+    }
+  ]
+}

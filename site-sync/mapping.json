@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T09:52:03.880321+00:00",
+  "updated": "2026-11-29T10:33:30.755715+00:00",
   "items": {
     "3 SB 3420 - 0B|35005573": {
       "siteId": "e586fd80-c867-5247-bb84-047bcaaef0c4",
@@ -3617,6 +3617,10 @@
     "60148204": {
       "siteId": "8cdbe0db-3ebc-5ba8-9103-16f820891c9d",
       "name": "Limit Switch Omron D4N-112G"
+    },
+    "60148289": {
+      "siteId": "62a41f4a-3a46-4cbf-961c-99b250b5930b",
+      "name": "KENDRION Rectifier 32 07103B01"
     },
     "60148290": {
       "siteId": "960883d8-b9e2-5d76-a3c3-3768e3cc7368",
@@ -7546,10 +7550,6 @@
       "siteId": "929a0743-4fc1-52aa-ab54-7730d0b225da",
       "name": "HEIDENHAIN RCN 8580 Rotary Encoder"
     },
-    "HMI TPC1530Ni|": {
-      "siteId": "c0dbd337-a45f-5807-9b29-74885447204e",
-      "name": "HMI TPC1530Ni"
-    },
     "HMI TPC7022Ei|": {
       "siteId": "5351a004-d4a8-422a-9fff-447a6a62dd43",
       "name": "HMI TPC7022Ei"
@@ -7717,10 +7717,6 @@
     "Joystick Control|35067110": {
       "siteId": "755718ba-71cd-5b36-b6b6-4f7b6e9832c7",
       "name": "Joystick Control"
-    },
-    "KENDRION Rectifier 32 07103B01|": {
-      "siteId": "62a41f4a-3a46-4cbf-961c-99b250b5930b",
-      "name": "KENDRION Rectifier 32 07103B01"
     },
     "KNC-400 Power BOX 24VDC E-1440|35081569": {
       "siteId": "4d688ff2-48dc-5e5f-afc5-55a775a7d735",
@@ -9081,10 +9077,6 @@
     "Pressure Transducer P26 0-5,0 kPa,4-20mA|35053061": {
       "siteId": "d9756744-5d8f-506b-ad26-848e71b43188",
       "name": "Pressure Transducer P26 0-5,0 kPa,4-20mA"
-    },
-    "Pressure Transmitter PT-124B-121-M14-152/460|": {
-      "siteId": "764f395f-ba9e-522b-bde4-db058d994bd1",
-      "name": "Pressure Transmitter PT-124B-121-M14-152/460"
     },
     "Pressure gauge D63, connection bottom 1/4\" -1/0bar|L-07100-00000-039": {
       "siteId": "181a9424-fffc-50cc-bc8f-57521930ee11",

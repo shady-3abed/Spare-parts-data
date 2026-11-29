@@ -1,0 +1,28 @@
+{
+  "run_id": "2026-11-29-1033",
+  "mode": "apply",
+  "generated_at_utc": "2026-11-29T10:33:30.753142+00:00",
+  "commands": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "62a41f4a-3a46-4cbf-961c-99b250b5930b",
+            "field": "newSap",
+            "before": [],
+            "after": [
+              "60148289"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 24
+      }
+    }
+  ]
+}
