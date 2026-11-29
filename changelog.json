@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-29",
+    "items": 2739,
+    "alerts": 2007,
+    "added": [
+      {
+        "name": "HMI TPC1530Ni",
+        "newsap": null
+      },
+      {
+        "name": "Pressure Transmitter PT-124B-121-M14-152/460",
+        "newsap": null
+      }
+    ],
+    "critical": [],
+    "resolved": [],
+    "stock_changes": [],
+    "note": ""
+  },
+  {
     "date": "2026-11-28",
     "items": 2737,
     "alerts": 2005,

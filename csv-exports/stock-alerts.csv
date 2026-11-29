@@ -1202,7 +1202,6 @@ Heater 380V/5KW,,,,2,0,,,No Min,,2
 heating-cooling element,60170242,30267621,W&H,2,0,,,No Min,,1
 HMI 6AV2123-2DB03-0AX0,60064385,878013724,Kampf,2,0,5,,No Min,,2
 HMI MCGS TPC1061HN,60174035,,,2,0,,,No Min,,2
-HMI TPC1530Ni,60174034,,,2,0,,,No Min,,2
 Hood Size 19 20 003 1440,,05007.02.0222,Compound,2,0,,,No Min,,1
 Illumination,,35064609,W&H,2,0,,,No Min,,1
 Illumination SUN OFL TR 1000 850 WH,,35101053,W&H,2,0,,,No Min,,1
@@ -1325,7 +1324,6 @@ Pressure sensor IS-3-0-2131,60172148,,,2,0,,,No Min,,1
 Pressure Switch 0.1-10 Bar,,2361189,W&H,2,0,,,No Min,,2
 Pressure Switch DS3101YMYYAYD0014,60125284,35090693,W&H,2,0,,,No Min,11932606,2
 PRESSURE SWTICH 1-10 BAR,60005203,2361186,W&H,2,0,,,No Min,12557080,3
-Pressure Transmitter PT-124B-121-M14-152/460,60172152,,,2,0,,,No Min,,2
 Proximity Sensor BHS B249V-PSD15-S04,60172147,05009.09.0017,Compound,2,0,,,No Min,,1
 Proximity Sensor Sensor KJ2-M8EB30-DPS-V1,60005534,,,2,0,1,,No Min,,1
 Proximity Sensor SJ2-M8EB32-DPS-V1,60170246,882116395,Kampf,2,0,0,,No Min,,1
@@ -1617,6 +1615,8 @@ Heater GC-heat/41KW/380V,60085180,5042942,Compound,1,0,,,No Min,,1
 HEIDENHAIN RCN 8580 Rotary Encoder,,35056111,W&H,1,0,,,No Min,,1
 HMI 6AV2 124-0GC01-0AX0,60003240,,,1,0,3,,No Min,,1
 HMI 6AV6647-0AF11-3AX0,60174036,,,1,0,,,No Min,,1
+HMI TPC1530Ni,60174034,,,1,0,,,No Min,,1
+HMI TPC1530Ni,,,,1,0,,,No Min,,1
 HUB Switch 8x 10/100TX/AC808,,913622355,Lemo,1,0,,,No Min,,2
 Illuminated Unit XVB-C6B8,,878008960,Kampf,1,0,0,,No Min,,1
 Indicator Light 3SB32 44-6AA40-0CC0,,05001.02.2013,Compound,1,0,,,No Min,,1
@@ -1762,6 +1762,8 @@ prepared field bus cable 1m RSSW-RKSW451-1M ; 6914118,,05009.01.1011,Compound,1,
 Pressure Guard 0.5-10bar,,913705438,Lemo,1,0,,,No Min,,1
 Pressure Switch R412010717,,35065582,W&H,1,0,,,No Min,,1
 pressure transducer 401010/000-459-405-504-20-61/000,,3S01419,Compound,1,0,,,No Min,,1
+Pressure Transmitter PT-124B-121-M14-152/460,60172152,,,1,0,,,No Min,,1
+Pressure Transmitter PT-124B-121-M14-152/460,,,,1,0,,,No Min,,1
 Pro 1/40 MK/1,,35044713,W&H,1,0,,,No Min,,1
 PROFIBUS bus connector 6GK1500-0EA02,60056403,,,1,0,10,,No Min,,1
 "profibus connector PB-DP SUB-D M12 TERM PS, 1140640000",,05008.08.0002,Compound,1,0,,,No Min,,1
