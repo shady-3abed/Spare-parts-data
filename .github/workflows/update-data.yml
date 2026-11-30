@@ -28,6 +28,10 @@ jobs:
       - name: Regenerate website_data.json
         run: python scripts/build_data.py
 
+      - name: Publish merges.json to repo root
+        run: |
+          if [ -f workbook/merges.json ]; then cp workbook/merges.json merges.json; fi
+          
       - name: Commit updated data
         run: |
           git config user.name "github-actions[bot]"
