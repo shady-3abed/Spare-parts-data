@@ -628,7 +628,23 @@ def main():
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
     n_alerts = write_csvs(catalog, sa_rows)
-    n_hist = update_changelog(entry)
+    # Skip the changelog entry when NOTHING changed at all (no added /
+    # critical / resolved / stock changes and same items/alerts counts),
+    # otherwise every Action re-run fills the timeline with identical
+    # empty entries and the dashboard keeps flagging a "new version".
+    empty_diff = (prev_catalog is not None and not entry['added']
+                  and not entry['critical'] and not entry['resolved']
+                  and not entry['stock_changes']
+                  and entry['items'] == len(prev_catalog)
+                  and entry['alerts'] == _alert_count(prev_catalog))
+    if empty_diff:
+        print('changelog: no changes — entry skipped (timeline stays clean)')
+        try:
+            n_hist = len(json.loads(CHANGELOG.read_text(encoding='utf-8')))
+        except Exception:
+            n_hist = 0
+    else:
+        n_hist = update_changelog(entry)
     print('changelog entries:', n_hist, '| added', len(entry['added']),
           '| critical', len(entry['critical']), '| resolved', len(entry['resolved']),
           '| stock changes', len(entry['stock_changes']), '| note:', entry['note'] or '-')
