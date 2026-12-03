@@ -79,12 +79,25 @@ jobs:
         run: pip install openpyxl
 
       - name: Check setup (secrets + variable)
-        if: ${{ secrets.SUPABASE_OWNER_EMAIL == '' || secrets.SUPABASE_OWNER_PASSWORD == '' || vars.SUPABASE_ANON_KEY == '' }}
+        # NOTE: secrets.* cannot be used in an if: expression (GitHub rejects
+        # it as "Unrecognized named-value: 'secrets'"), so the check lives
+        # inside the script, with the values passed via env: instead.
+        env:
+          OWNER_EMAIL: ${{ secrets.SUPABASE_OWNER_EMAIL }}
+          OWNER_PASSWORD: ${{ secrets.SUPABASE_OWNER_PASSWORD }}
+          ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
         run: |
-          echo "::error::Round-trip is not set up yet. In repo Settings -> Secrets and variables -> Actions add:"
-          echo "::error::  Secrets: SUPABASE_OWNER_EMAIL, SUPABASE_OWNER_PASSWORD (owner Supabase login)"
-          echo "::error::  Variables: SUPABASE_ANON_KEY (publishable key from the inventory site's service-config.mjs)"
-          exit 1
+          missing=""
+          [ -z "$OWNER_EMAIL" ] && missing="$missing SUPABASE_OWNER_EMAIL"
+          [ -z "$OWNER_PASSWORD" ] && missing="$missing SUPABASE_OWNER_PASSWORD"
+          [ -z "$ANON_KEY" ] && missing="$missing SUPABASE_ANON_KEY"
+          if [ -n "$missing" ]; then
+            echo "::error::Round-trip is not set up yet. In repo Settings -> Secrets and variables -> Actions add:$missing"
+            echo "::error::  Secrets: SUPABASE_OWNER_EMAIL, SUPABASE_OWNER_PASSWORD (owner Supabase login)"
+            echo "::error::  Variables: SUPABASE_ANON_KEY (publishable key from the inventory site's service-config.mjs)"
+            exit 1
+          fi
+          echo "Setup OK."
 
       - name: Find the workbook (same rule as build_data.py)
         id: find
