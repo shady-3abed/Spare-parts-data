@@ -92,7 +92,8 @@ def write_csvs(catalog, sa_rows):
 # The dashboard's "سجل التحديثات" tab reads changelog.json (repo root) via the
 # same channels as website_data.json. It expects a JSON array, newest first,
 # of entries: {date, items, alerts, added, critical, resolved,
-# stock_changes, note}. added/critical/resolved are [{name, newsap}];
+# stock_changes, removed, note}. added/critical/resolved/removed are
+# [{name, newsap}];
 # stock_changes are [{name, newsap, old, new}] for |new-old| >= 10.
 # The diff is computed against the PREVIOUS website_data.json catalog, AFTER
 # the stock-changes.json overrides are applied (i.e. the final catalog).
@@ -149,6 +150,7 @@ def compute_changelog_entry(new_catalog, prev_catalog, run_date):
         'critical': [],
         'resolved': [],
         'stock_changes': [],
+        'removed': [],
         'note': '',
     }
     if prev_catalog is None:
@@ -157,8 +159,10 @@ def compute_changelog_entry(new_catalog, prev_catalog, run_date):
     old_by_key = {}
     for c in prev_catalog:
         old_by_key[_cat_key(c)] = c
+    new_keys = set()
     for c in new_catalog:
         key = _cat_key(c)
+        new_keys.add(key)
         old = old_by_key.get(key)
         if old is None:
             entry['added'].append(_item_ref(c))
@@ -174,6 +178,9 @@ def compute_changelog_entry(new_catalog, prev_catalog, run_date):
             entry['stock_changes'].append({'name': c.get('name'),
                                            'newsap': c.get('newsap'),
                                            'old': os_, 'new': ns})
+    for key, old in old_by_key.items():
+        if key not in new_keys:
+            entry['removed'].append(_item_ref(old))
     return entry
 
 
@@ -635,6 +642,7 @@ def main():
     empty_diff = (prev_catalog is not None and not entry['added']
                   and not entry['critical'] and not entry['resolved']
                   and not entry['stock_changes']
+                  and not entry['removed']
                   and entry['items'] == len(prev_catalog)
                   and entry['alerts'] == _alert_count(prev_catalog))
     if empty_diff:
@@ -647,7 +655,8 @@ def main():
         n_hist = update_changelog(entry)
     print('changelog entries:', n_hist, '| added', len(entry['added']),
           '| critical', len(entry['critical']), '| resolved', len(entry['resolved']),
-          '| stock changes', len(entry['stock_changes']), '| note:', entry['note'] or '-')
+          '| stock changes', len(entry['stock_changes']),
+          '| removed', len(entry['removed']), '| note:', entry['note'] or '-')
     print('CSV exports:', 'stock-alerts', n_alerts, '| catalog', len(catalog),
           '| stock-analysis', len(sa_rows))
     print('catalog entries:', len(catalog))
