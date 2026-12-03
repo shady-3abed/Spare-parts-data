@@ -1,6 +1,16 @@
 # مزامنة بيانات موقع المخزن (Cloudflare Pages + Supabase) من الورك بوك
 # ---------------------------------------------------------------------------
 # ماذا يفعل:
+#   0. يخبز رصيد المسودة في نسخة الورك بوك المحلية أولاً
+#      (scripts/roundtrip.py --supabase) — قبل أن يقرأ أي شيء الورك بوك.
+#      السبب: بدون الخَبز، المزامنة تقرأ رصيد الورك بوك القديم وتكتبه في
+#      المسودة، فترجع أي تعديل «وصلت» في المسودة لنفس حدث الرفع. بالخَبز
+#      أولاً، build_data.py يولّد website_data.json من القيم المخبوزة،
+#      وdiff_item لا يجد فرقاً في الرصيد، فيبقى تعديل المسودة.
+#      الخَبز يستبدل نسخة العمل فقط ولا يعمل commit أبداً — الـ commit
+#      للنسخة المخبوزة ملك الـ Action المنفصل (roundtrip.yml) برسالة
+#      فيها [skip ci]. خطوة الـ commit هنا تضيف تقارير المزامنة و
+#      mapping.json فقط، فالورك بوك المخبوز لا يتسرب لأي commit.
 #   1. يولّد website_data.json من جديد من الورك بوك (scripts/build_data.py)
 #      — فهو لا يعتمد على توقيت الـ workflow الخاص بالبيانات.
 #   2. يشغّل scripts/sync_site.py لمقارنة كتالوج الورك بوك بمسودة الموقع
@@ -15,15 +25,24 @@
 # المصادقة: مستخدم Supabase مخصّص للمزامنة. بريده وكلمة مروره في
 # GitHub Secrets باسم SUPABASE_SYNC_EMAIL و SUPABASE_SYNC_PASSWORD
 # (أُنشئا بواسطة عادل/أدورا). لا تضع أي كلمة مرور في هذا الملف أبداً.
+# الخَبز يحتاج كمان: SUPABASE_OWNER_EMAIL و SUPABASE_OWNER_PASSWORD
+# (دخول المالك) ومتغير SUPABASE_ANON_KEY — التلاتة موجودين أصلاً في
+# الريبو من أجل الـ Action المنفصل، ومفيش إعداد جديد مطلوب.
 #
 # ملاحظة أمان: نسخة owner-state الاحتياطية (site-sync/last-owner-backup.json)
 # تحتوي بيانات داخلية (سجل التدقيق، المشتريات، الطلبات، الحركات) — لذلك
 # تُرفع كـ workflow artifact فقط ولا تُحفظ أبداً في المستودع العام.
 # الـ commit يحفظ فقط site-sync/reports/ و site-sync/mapping.json.
 #
+# ملاحظة عن website_data.json: الـ workflow الموازي (update-data.yml) يقرأ
+# الورك بوك الأصلي من نفس الـ push ويولّد website_data.json منه، فبعد رفع
+# فيه تعديل «وصلت» قد يظهر رصيد اللوحة قديماً حتى الرفع التالي، بينما
+# الموقع (المسودة) صحيح فوراً. النسخة المخبوزة يلتزمها الـ Action المنفصل
+# في الريبو، فالرفع التالي يوحّد الكل. هذا أفضل من ضياع التعديل كلياً.
+#
 # التثبيت: هذا الملف لا يمكن دفعه عبر الـ API — الصقه بنفسك في
-# .github/workflows/sync-site.yml من واجهة GitHub (Add file → Create new
-# file)، ثم احفظ. سيظهر الـ workflow في تبويب Actions بعد أول push.
+# .github/workflows/sync-site-workflow.yml من واجهة GitHub (افتح الملف
+# ودوس علامة القلم، حدّد الكل والصق، ثم Commit).
 
 name: Sync site data
 
@@ -64,6 +83,76 @@ jobs:
 
       - name: Install dependencies
         run: pip install openpyxl pandas
+
+      # فحص إعداد الخَبز. ملاحظة: secrets.* لا يمكن استخدامها في تعبير if:
+      # (GitHub يرفضها بـ "Unrecognized named-value: 'secrets'")، لذلك
+      # الفحص يعيش داخل السكربت والقيم تمر عبر env:.
+      - name: Check bake setup (secrets + variable)
+        env:
+          OWNER_EMAIL: ${{ secrets.SUPABASE_OWNER_EMAIL }}
+          OWNER_PASSWORD: ${{ secrets.SUPABASE_OWNER_PASSWORD }}
+          ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+        run: |
+          missing=""
+          [ -z "$OWNER_EMAIL" ] && missing="$missing SUPABASE_OWNER_EMAIL"
+          [ -z "$OWNER_PASSWORD" ] && missing="$missing SUPABASE_OWNER_PASSWORD"
+          [ -z "$ANON_KEY" ] && missing="$missing SUPABASE_ANON_KEY"
+          if [ -n "$missing" ]; then
+            echo "::error::Bake is not set up yet. In repo Settings -> Secrets and variables -> Actions add:$missing"
+            echo "::error::  Secrets: SUPABASE_OWNER_EMAIL, SUPABASE_OWNER_PASSWORD (owner Supabase login)"
+            echo "::error::  Variables: SUPABASE_ANON_KEY (publishable key from the inventory site's service-config.mjs)"
+            exit 1
+          fi
+          echo "Bake setup OK."
+
+      - name: Find the workbook (same rule as build_data.py)
+        id: find
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          d = Path('workbook')
+          exact = d / 'All_Machines_Spareparts_Final.xlsm'
+          if exact.exists():
+              wb = exact
+          else:
+              cands = sorted(d.glob('*.xlsm')) + sorted(d.glob('*.xlsx'))
+              if len(cands) != 1:
+                  raise SystemExit(
+                      f"expected exactly one workbook in workbook/, found {len(cands)} — refusing to guess")
+              wb = cands[0]
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'workbook={wb}\n')
+          print(f'workbook: {wb}')
+          PY
+
+      # الخَبز قبل أي قراءة للورك بوك. يستبدل نسخة العمل فقط ولا يعمل
+      # commit — الـ commit للنسخة المخبوزة ملك roundtrip.yml المنفصل.
+      # set -euo pipefail: أي فشل يوقف المهمة قبل أن تقرأ build_data.py
+      # ورك بوك غير مخبوز أو نصف مخبوز.
+      - name: Bake draft stock into the workbook copy
+        id: bake
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          SUPABASE_OWNER_EMAIL: ${{ secrets.SUPABASE_OWNER_EMAIL }}
+          SUPABASE_OWNER_PASSWORD: ${{ secrets.SUPABASE_OWNER_PASSWORD }}
+        run: |
+          set -euo pipefail
+          WB="${{ steps.find.outputs.workbook }}"
+          REPORT="$RUNNER_TEMP/baked.report.json"
+          python scripts/roundtrip.py --supabase \
+            --workbook "$WB" \
+            --out "$RUNNER_TEMP/baked.xlsm" \
+            --report "$REPORT"
+          APPLIED=$(python -c "import json; print(len(json.load(open('$REPORT'))['applied']))")
+          echo "applied=$APPLIED" >> "$GITHUB_OUTPUT"
+          if [ "$APPLIED" != "0" ]; then
+            mv "$RUNNER_TEMP/baked.xlsm" "$WB"
+            echo "Baked $APPLIED item(s) into the working-copy workbook."
+          else
+            echo "Workbook already agrees with the draft (0 changes)."
+          fi
 
       - name: Regenerate website_data.json from the workbook
         run: python scripts/build_data.py
