@@ -1,0 +1,145 @@
+# Bake the inventory site's draft stock into the workbook (free round-trip).
+#
+# What it does:
+#   On every push to workbook/ (and on manual dispatch), it signs in to
+#   Supabase as the OWNER, reads the live draft via RPC inventory_live_owner,
+#   and runs scripts/roundtrip.py --supabase against the just-uploaded
+#   workbook. If the draft stock differs from the workbook, the baked copy
+#   (same file, stock cells updated, VBA macros byte-identical) is committed
+#   back to workbook/ so the repo always holds a workbook that agrees with
+#   the draft. If nothing differs, nothing is committed.
+#
+# Files this needs in the repo (push them together with this file):
+#   scripts/roundtrip.py   (copy from workbook-roundtrip/github-action/scripts/)
+#
+# Setup (the user adds these in repo Settings -> Secrets and variables ->
+# Actions; the workflow fails fast with instructions until they exist):
+#   Secrets:   SUPABASE_OWNER_EMAIL, SUPABASE_OWNER_PASSWORD
+#              (the owner's Supabase login; the JWT lives in memory only)
+#   Variables: SUPABASE_ANON_KEY
+#              (the publishable key from the inventory site's
+#              service-config.mjs; SUPABASE_URL defaults to this project)
+#
+# Loop guard: the bake commit message contains "[skip ci]". GitHub does not
+# start push-triggered workflows for a commit carrying that marker, so the
+# commit triggers neither this workflow nor update-data.yml nor the site
+# sync again. Second layer: roundtrip.py is idempotent — a re-run on an
+# already-baked workbook applies 0 changes and commits nothing.
+#
+# KNOWN LIMITATION (read ROUNDTRIP_ACTION_AR.md before relying on this):
+# this workflow runs concurrently with the site sync, which reads the
+# UN-baked workbook from the same push and can therefore write the old
+# workbook stock back into the draft in that same upload event. The bake
+# still lands in the repo's workbook copy, and everything converges as soon
+# as that baked copy is the one uploaded — but a draft-only stock bump is
+# NOT guaranteed to survive the very upload that triggers this run. The
+# deterministic fix (bake inside the sync workflow before it reads the
+# workbook) is a separate decision; it touches the sync and is NOT part
+# of this file.
+#
+# Never delete stock-changes.json here: after baking, its overrides are
+# no-ops (same values), and deleting it automatically is out of scope.
+# Min-stock overrides are never baked (roundtrip.py refuses them).
+
+name: Bake draft stock into workbook
+
+'on':
+  push:
+    paths:
+      - 'workbook/**'
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: 'Dry run: bake and report, but commit nothing'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+# One bake at a time — two concurrent bakes could push conflicting commits.
+concurrency:
+  group: roundtrip-workbook
+  cancel-in-progress: false
+
+jobs:
+  roundtrip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install openpyxl
+
+      - name: Check setup (secrets + variable)
+        if: ${{ secrets.SUPABASE_OWNER_EMAIL == '' || secrets.SUPABASE_OWNER_PASSWORD == '' || vars.SUPABASE_ANON_KEY == '' }}
+        run: |
+          echo "::error::Round-trip is not set up yet. In repo Settings -> Secrets and variables -> Actions add:"
+          echo "::error::  Secrets: SUPABASE_OWNER_EMAIL, SUPABASE_OWNER_PASSWORD (owner Supabase login)"
+          echo "::error::  Variables: SUPABASE_ANON_KEY (publishable key from the inventory site's service-config.mjs)"
+          exit 1
+
+      - name: Find the workbook (same rule as build_data.py)
+        id: find
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          d = Path('workbook')
+          exact = d / 'All_Machines_Spareparts_Final.xlsm'
+          if exact.exists():
+              wb = exact
+          else:
+              cands = sorted(d.glob('*.xlsm')) + sorted(d.glob('*.xlsx'))
+              if len(cands) != 1:
+                  raise SystemExit(
+                      f"expected exactly one workbook in workbook/, found {len(cands)} — refusing to guess")
+              wb = cands[0]
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'workbook={wb}\n')
+          print(f'workbook: {wb}')
+          PY
+
+      - name: Bake draft stock into a copy
+        id: bake
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          SUPABASE_OWNER_EMAIL: ${{ secrets.SUPABASE_OWNER_EMAIL }}
+          SUPABASE_OWNER_PASSWORD: ${{ secrets.SUPABASE_OWNER_PASSWORD }}
+        run: |
+          set -euo pipefail
+          WB="${{ steps.find.outputs.workbook }}"
+          REPORT="$RUNNER_TEMP/baked.report.json"
+          python scripts/roundtrip.py --supabase \
+            --workbook "$WB" \
+            --out "$RUNNER_TEMP/baked.xlsm" \
+            --report "$REPORT"
+          APPLIED=$(python -c "import json; print(len(json.load(open('$REPORT'))['applied']))")
+          echo "applied=$APPLIED" >> "$GITHUB_OUTPUT"
+          echo "Applied stock changes for $APPLIED item(s)."
+
+      - name: Commit the baked workbook
+        if: ${{ steps.bake.outputs.applied != '0' && (github.event_name != 'workflow_dispatch' || inputs['dry-run'] != true) }}
+        run: |
+          set -euo pipefail
+          WB="${{ steps.find.outputs.workbook }}"
+          mv "$RUNNER_TEMP/baked.xlsm" "$WB"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add "$WB"
+          git commit -m "Bake draft stock into workbook [skip ci]"
+          git push || (git pull --rebase origin main && git push)
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "Applied: ${{ steps.bake.outputs.applied }} item(s)."
+          echo "Commit: ${{ steps.bake.outputs.applied != '0' && (github.event_name != 'workflow_dispatch' || inputs['dry-run'] != true) }}"
