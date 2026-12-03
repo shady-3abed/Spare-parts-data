@@ -178,10 +178,17 @@ jobs:
           if-no-files-found: ignore
           retention-days: 90
 
+      # NOTE (2026-12-03, run #17): the in-sync bake replaces the
+      # working-copy workbook, leaving an unstaged modification.
+      # When the push is rejected (a parallel workflow committed
+      # first), the rebase fallback must discard that copy too —
+      # otherwise `git pull --rebase` refuses with "unstaged
+      # changes" and the report commit is lost. The baked copy is
+      # never committed here; roundtrip.yml owns the commit-back.
       - name: Commit sync reports and mapping
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add site-sync/reports/ site-sync/mapping.json
           git diff --cached --quiet || git commit -m "Site sync report (${{ github.event_name }} #${{ github.run_number }})"
-          git push || (git checkout -- website_data.json csv-exports changelog.json && git pull --rebase origin main && git push)
+          git push || (git checkout -- website_data.json csv-exports changelog.json workbook/ && git pull --rebase origin main && git push)
