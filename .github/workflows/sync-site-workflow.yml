@@ -50,7 +50,7 @@ on:
   push:
     paths:
       - 'workbook/**'
- workflow_dispatch:
+  workflow_dispatch:
     inputs:
       mode:
         description: 'dry-run (تقرير فقط، لا كتابة) أو apply (تنفيذ + نشر لو نظيف)'
