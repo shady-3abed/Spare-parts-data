@@ -1414,7 +1414,7 @@ def apply_with_retry(sb, plan_builder, out_dir, run_id, prune=False, prune_max=3
             f'{len(plan["import_changes"])} in {len(plan["import_chunks"])} chunks')
         try:
             version, generation, errors = execute_apply(
-                sb, plan, owner, out_dir, run_id)
+                sb, plan, owner, out_dir, run_id, prune=prune, prune_max=prune_max)
             return (plan, first_version, first_generation, version,
                     generation, errors)
         except ServerRejected as e:
