@@ -1355,6 +1355,23 @@ def execute_apply(sb, plan, owner, out_dir, run_id, prune=False, prune_max=30):
         generation = r.get('generation', generation)
         log(f'import chunk {i + 1}/{len(plan["import_chunks"])} '
             f'({len(ch)} changes, version {version})')
+      # 3b. Optional safe manual prune of site-only items (capped at prune_max).
+    if prune and plan.get('site_only_items'):
+        prune_ids = [it['id'] for it in plan['site_only_items'] if it.get('id')]
+        if len(prune_ids) > prune_max:
+            warn(f'PRUNE REFUSED: {len(prune_ids)} site-only items exceeds safety limit ({prune_max})')
+        elif prune_ids:
+            try:
+                pr = sb._rpc('inventory_live_prune_items',
+                             {'p_ids': prune_ids, 'p_expected': version, 'p_max': prune_max},
+                             token=sb.token)
+                version = pr.get('version', version)
+                generation = pr.get('generation', generation)
+                log(f"pruned {len(pr.get('deleted') or [])} site-only items "
+                    f"(skipped_linked={len(pr.get('skipped_linked') or [])}, version {version})")
+            except (ServerRejected, SyncError) as e:
+                errors.append(f'prune: {e}')
+                return version, generation, errors
     # 4. Publish only on a clean run.
     if plan['publish']:
         try:
