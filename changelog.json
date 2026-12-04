@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-04",
+    "items": 2732,
+    "alerts": 2000,
+    "added": [
+      {
+        "name": "Memory Card 6ES7 953-8LG20-0AA0",
+        "newsap": null
+      },
+      {
+        "name": "Motor MKH831B04/345KW",
+        "newsap": null
+      }
+    ],
+    "critical": [],
+    "resolved": [],
+    "stock_changes": [],
+    "removed": [
+      {
+        "name": "Contact NC 3SB3400-0C",
+        "newsap": null
+      },
+      {
+        "name": "Memory Card 6ES7953-8LG20-0AA0",
+        "newsap": null
+      },
+      {
+        "name": "Motor MKH831B04/345KW",
+        "newsap": null
+      },
+      {
+        "name": "Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC",
+        "newsap": null
+      },
+      {
+        "name": "Siemens Current Transformer 4NC5112-2BC20",
+        "newsap": null
+      },
+      {
+        "name": "threephase motor MKH831B04",
+        "newsap": null
+      },
+      {
+        "name": "Transverse Auxiliary Switch 3RV2901-2E",
+        "newsap": null
+      }
+    ],
+    "note": ""
+  },
+  {
     "date": "2026-12-03",
     "items": 2737,
     "alerts": 2005,

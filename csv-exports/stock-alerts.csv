@@ -340,6 +340,7 @@ Web Guide Unit Cable 3M,60004146,35043960,W&H,11,0,,,No Min,,7
 AFS Corona Insulating Bush,60147495,35028990,W&H,10,0,,,No Min,11851661,5
 AFS Corona Roll Carbon Brush,60147496,,,10,0,,,No Min,,5
 AFS Corona Roll Carbon Brush Holder,60147497,35066385,W&H,10,0,,,No Min,,5
+Auxiliary Contact 3RV2901-2E,60046541,05002.02.3049,Compound,10,0,8,,No Min,,2
 Bus Cable,,35081878,W&H,10,0,,,No Min,,1
 Bus Cable,,35081872,W&H,10,0,,,No Min,,1
 Bus Cable,,35004893,W&H,10,0,,,No Min,,1
@@ -401,7 +402,6 @@ Ventilator K2D200-AB18-06/60W-0.11A,,35094528,W&H,10,0,,,No Min,,1
 Viscosty Sensor,60131182,35090110,W&H,10,0,,,No Min,,1
 Width Camera Kundig G-4362,60171984,35063411,W&H,10,0,,,No Min,12583842,5
 Winder Hoist Remote XAC-A2913,,35138811,W&H,10,0,,,No Min,,5
-Auxiliary Contact 3RV2901-2E,60046541,,,9,0,8,,No Min,,2
 Auxiliary overload 3RV2901-2F,,,,9,0,,,No Min,,1
 "BASE ENCLOSURE NR.09 30 006 0301 HAN6B AG-LB ""04361""",,35031534,W&H,9,0,,,No Min,,3
 Base Unit 6ES7193-6BP20-0DA0,60054050,878013981,Kampf,9,0,3,,No Min,,1
@@ -619,7 +619,7 @@ Line Filter 200A/3x480VAC,,35036628,W&H,6,0,,,No Min,,3
 Line Reactor 12Z1B04-1000/380V/10A,,35094080,W&H,6,0,,,No Min,,2
 "LINK PLUG NR.: 2000-402 1mm² 2-FACH GR ""19836""",,,,6,0,,,No Min,,3
 "machine illumination Ex LED, 52 W",60129497,35064830,W&H,6,0,,,No Min,12501998,3
-Memory Card 6ES7953-8LG20-0AA0,,878004738,Kampf,6,0,0,,No Min,,1
+Memory Card 6ES7 953-8LG20-0AA0,,878004738,Kampf,6,0,0,,No Min,,1
 Motor 1AV3105B/1LE10031AB522FB4-Z/3KW,,35090865,W&H,6,0,,,No Min,,2
 Motor 1PH8103-1HF1 3-1HB2-Z,,35073759,W&H,6,0,,,No Min,,3
 Motor G02C-DM71G4 TS 0.37KW,,35086746,W&H,6,0,,,No Min,,3
@@ -946,7 +946,6 @@ Climate Control Unit,,35049240,W&H,3,0,,,No Min,,3
 "Connection Cable for VL-P-D-10-P6-CON300-0-DIN47100, Material T0110/10M",,05017.42.0003,Compound,3,0,,,No Min,,1
 Connection Plug 9-pl./DE 9S K91,,4142220,W&H,3,0,,,No Min,,1
 Connection Plug DA-15P-K91,,4142164,W&H,3,0,,,No Min,,1
-Contact NC 3SB3400-0C,,,,3,0,,,No Min,,1
 CONTACTOR 3RT1015-1BB42,60042387,,,3,0,,,No Min,,1
 Contactor 3RT2016-2AB01,,,,3,0,,,No Min,,1
 Contactor 3RT2025-2AP00 + 3RH2911-2HA,60004357,,,3,0,,,No Min,,1
@@ -1707,7 +1706,7 @@ Motor KPER90L4H/1.5KW/1420 RPM,,,,1,0,,,No Min,,1
 Motor KSB ETCB050-032-200 CCXAS10D200752 B/7.5KW/3000RPM,,5041985,Compound,1,0,,,No Min,,1
 Motor M2AA090LB-4 (1.1KW),,,,1,0,,,No Min,,1
 Motor M2AA090LD-4 (1.5KW),,,,1,0,,,No Min,,1
-Motor MKH831B04/345KW,,,,1,0,,,No Min,,1
+Motor MKH831B04/345KW,,90191455,Compound,1,0,,,No Min,,1
 Motor R57-DRN90S4/MM11 (1.1KW),60003631,,,1,0,1,,No Min,,1
 Motor Rital SK 3237.100,60004923,913751433,Lemo,1,0,,,No Min,12556997,1
 MOTOR SIE 1PH8133-1DD02-2BA1-Z,60174001,,,1,0,0,,No Min,,1
@@ -1800,7 +1799,6 @@ Rittal Switch Cabinet AX1038.000,,882158320,Kampf,1,0,0,,No Min,,1
 Rotary Encoder 424B19A05001,,878010043,Kampf,1,0,0,,No Min,,1
 Router EWON Cosy EC6133C,,,,1,0,0,,No Min,,1
 Safe Module PILZ PNOZ m EF 1MM/772170,60036908,,,1,0,0,,No Min,,1
-Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC,,5028323,Compound,1,0,,,No Min,,1
 Safety Module PILZ 772170,,,,1,0,,,No Min,,1
 safety relay 3SK1122-2CB41,60051387,,,1,0,3,,No Min,,1
 Safety Relay 3TK2840-1BB40,60148290,,,1,0,,,No Min,,1
@@ -1824,7 +1822,6 @@ service switch KG10 T103/40 KS51V/20A,,05002.12.0036,Compound,1,0,,,No Min,,1
 Service Switch KG41 T103/40 KL11V/40A,,05002.12.0045,Compound,1,0,,,No Min,,1
 Servo Actuator SSC619TT,60081000,35066029,W&H,1,0,,,No Min,,1
 Setpoint Controller MBG 11a,,,,1,0,,,No Min,,1
-Siemens Current Transformer 4NC5112-2BC20,,,,1,0,,,No Min,,1
 Signal Base XVB-Z02A,,878002378,Kampf,1,0,,,No Min,,1
 Signal LED XVB-C33,,878008954,Kampf,1,0,,,No Min,,1
 Signal LED XVB-C34,60158582,878008953,Kampf,1,0,0,,No Min,,1
@@ -1883,7 +1880,6 @@ Thermal 3RV2811-1KD10/12.5A,,35072318,W&H,1,0,,,No Min,,1
 "Thermocouple Fe-CuNi, Type ""J""/GF 7012.1.FK-J.i.8.W.18.VK-17.3000.A.400°C",60004322,5010947,Compound,1,0,1,,No Min,,1
 thermostat,,NSYCCOTHC,Compound,1,0,,,No Min,,1
 Thermostat FZK 01170.0-00,,878004998,Kampf,1,0,,,No Min,,1
-threephase motor MKH831B04,,90191455,Compound,1,0,,,No Min,,1
 Time Relay 3RP1531-2AP30,,05002.02.2037,Compound,1,0,,,No Min,,1
 Touch Screen MT8070IE,,,,1,0,,,No Min,,1
 Touch Screen MT8100IE,,,,1,0,,,No Min,,1
@@ -1900,7 +1896,6 @@ Transformer USTE 1600/2X115,,,,1,0,,,No Min,,1
 Transformer USTE 2500/2X115,,,,1,0,,,No Min,,1
 TRANSFORMER/100VA/400V:24V,,,,1,0,,,No Min,,1
 TRANSFORMER/200VA/400V:24V,,,,1,0,,,No Min,,1
-Transverse Auxiliary Switch 3RV2901-2E,,05002.02.3049,Compound,1,0,,,No Min,,1
 TS Adapter 6EST 972-0CB35-0XA0,60049741,,,1,0,,,No Min,,1
 Ultrasonic Sensor KURT1600-M18KB93-ANU-V2,60170259,882101829,Kampf,1,0,0,,No Min,,1
 UPS USV 20000-WH/DR2 - 20 kVA/KW,,35073519,W&H,1,0,,,No Min,,1

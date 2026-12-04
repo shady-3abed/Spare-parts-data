@@ -105,7 +105,7 @@ AUXILIARY CONTACT 3RH2911-1HA11,60045776,,,,41,7,,,No Min,1,1
 Auxiliary Contact 3RH2911-2HA22,60062757,,,,1,0,4,,No Min,1,1
 AUXILIARY CONTACT 3RH2911-2HA31,,,,,2,0,0,,No Min,2,2
 Auxiliary Contact 3RV2901-1E,,,35072320,W&H,15,,,,No Min,1,1
-Auxiliary Contact 3RV2901-2E,60046541,,,,9,0,8,,No Min,2,2
+Auxiliary Contact 3RV2901-2E,60046541,,05002.02.3049,Compound,10,0,8,,No Min,2,2
 Auxiliary Contact A9A26924,60049894,,878013692,Kampf,20,0,0,,No Min,2,2
 Auxiliary Contact HK1-11,60155130,,,,11,16,,,No Min,1,1
 Auxiliary Contact LANN11N,,,,,2,0,,,No Min,2,2
@@ -502,8 +502,7 @@ Contact Insert 09320643001/ 16A/500V,,,35048210,W&H,1,,,,No Min,1,1
 Contact Insert HAN 3 A BU,,,4140112,W&H,12,,,,No Min,6,6
 Contact Insert Han A/4pl./3A,,,35028962,W&H,2,,,,No Min,5,5
 Contact NC -M22-CK01,60087390,,35009415,W&H,11,0,6,,No Min,8,8
-Contact NC 3SB3400 - 0C,60084195,,35005566,W&H,36,1,,,No Min,5,5
-Contact NC 3SB3400-0C,,,,,3,0,,,No Min,1,1
+Contact NC 3SB3400-0C,60084195,,35005566,W&H,39,1,,,No Min,6,6
 Contact NC 3SB3420 - 0C,60006035,,35005574,W&H,9,0,7,,No Min,5,5
 Contact No 3SB3400-0B,60023444,,35005565,W&H,227,0,2,,No Min,6,6
 CONTACT XEN G1191,60061617,,,,0,5,,,No Min,1,1
@@ -1403,7 +1402,7 @@ Memory Card 5 CF CRD.0512-04 / 512 MB,60084283,,35035108,W&H,47,1,,,No Min,7,7
 memory card 64GB,,,35076861,W&H,2,,,,No Min,2,2
 Memory Card 6ES7 953-8LG11-0AA0,,,,,1,0,,,No Min,1,1
 Memory Card 6ES7 953-8LG20-0AA0,,,,,1,0,,,No Min,1,1
-Memory Card 6ES7953-8LG20-0AA0,,,878004738,Kampf,6,0,0,,No Min,1,1
+Memory Card 6ES7 953-8LG20-0AA0,,,878004738,Kampf,6,0,0,,No Min,1,1
 Memory Card 6ES7953-8LJ31-0AA0,60068080,,,,2,0,1,,No Min,2,2
 Memory Card 6ES7953-8LM31-0AA0,60048266,,878007617,Kampf,1,0,2,,No Min,1,1
 Memory Card 6ES7954-8LC01-0AA0,,,35602328,P.S,1,0,,,No Min,1,1
@@ -1583,7 +1582,7 @@ Motor M15,,,913705043,Lemo,2,,,,No Min,1,1
 Motor M2AA090LB-4 (1.1KW),,,,,1,0,,,No Min,1,1
 Motor M2AA090LD-4 (1.5KW),,,,,1,0,,,No Min,1,1
 Motor MATTKE MDCES86124V01/180V/1.2A,60081056,,35097883,W&H,4,0,,,No Min,1,1
-Motor MKH831B04/345KW,,,,,1,0,,,No Min,1,1
+Motor MKH831B04/345KW,,,90191455,Compound,1,0,,,No Min,1,1
 MOTOR MULTI C SAV/IGS 500 LEFT,60001615,6229962,,,0,0,4,,No Min,3,3
 MOTOR MULTI C SAV/IGS 500 Right,60084204,6234979,35039393,W&H,0,1,,,No Min,3,3
 Motor Nidec 403.281/24V,60135654,6234462,930042803,Lemo,35,2,,,No Min,4,4
@@ -2088,7 +2087,7 @@ safety limit switch 2Ö/1S XCS-A702,60003745,,05009.12.0009,Compound,2,0,,,No Mi
 "Safety Line DINA, DNSL-DS",,,35058187,W&H,12,,,,No Min,2,2
 "Safety Line DINA, DNSL-ZMK",,,35058186,W&H,2,,,,No Min,2,2
 Safety Line DNSL-R7,,,35058189,W&H,2,,,,No Min,2,2
-Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC,,,5028323,Compound,1,,,,No Min,1,1
+Safety Lock AZM 170SK-11/02ZK-2197-24VAC/DC,60003410,,5028323,Compound,2,1,,,No Min,1,1
 Safety Mat,60159876,,35056544,W&H,4,,,,No Min,2,2
 Safety Mat FB2800,60159846,,35058583,W&H,4,,,,No Min,2,2
 Safety Module PILZ 772170,,,,,1,0,,,No Min,1,1
@@ -2128,7 +2127,6 @@ Safety switch XCS PA 592,60004239,,M-03700-00000-003,NGR,5,1,,,No Min,1,1
 Safety Valve VS2672530-KG00,,,879000904,Kampf,3,0,0,,No Min,1,1
 Safety Valve VS2672531-KG00,,,879001024,Kampf,3,0,0,,No Min,1,1
 SALTER NZMH2 ME220 265788 EATON,60151003,,,,4,1,0,,No Min,1,1
-Schmersal AZM 170SK-11/02ZK-2197,60003410,,,,1,1,,,No Min,1,1
 SCHNEIDER Transformer ECED 400/24V - 100VA,,,,,1,,,,No Min,1,1
 "Screen changer K-SWE 180, 400V",,,R-01100-00180-001,NGR,0,,,,No Min,1,1
 Screen Touch PP320,60174174,,35030908,W&H,8,1,,,No Min,4,4
@@ -2241,7 +2239,6 @@ Siba 63 A / Ultra Rapid,,,35018096,W&H,12,,,,No Min,1,1
 SIBA Fuse 70-001-02/6.3A,,,,,4,0,,,No Min,1,1
 Sick Configuration Cable DSL-8U04G02M025KM1,60174094,,,,0,0,,,No Min,1,1
 SIE. 6ES7 138-4CA00-0AA0 / PM-E,60055484,,,,0,0,,,No Min,1,1
-Siemens Current Transformer 4NC5112-2BC20,,,,,1,,,,No Min,1,1
 Siemens SSR 3RF2350-3AA04,,,,,4,,,,No Min,1,1
 Signal Base XVB-Z02A,,,878002378,Kampf,1,0,,,No Min,1,1
 "Signal Converter EL-PNM, NW7G1/4 24V",60153657,6280384,2855002,W&H,10,1,,,No Min,5,5
@@ -2585,7 +2582,6 @@ Thermostat FZK 01170.0-00,,,878004998,Kampf,1,,,,No Min,1,1
 Thermostat NTK1-111G,,,,,6,0,,,No Min,2,2
 Thermostat RTA200C230/SK3367.810,60153099,,35000562,W&H,8,0,,,No Min,4,4
 THERMOSTAT TYP WR 81.009-2,60153840,6280739,35056724,W&H,2,3,,,No Min,2,2
-threephase motor MKH831B04,,,90191455,Compound,1,0,,,No Min,1,1
 Time Relay 3RP1531-2AP30,,,05002.02.2037,Compound,1,0,,,No Min,1,1
 "Timer 0,1...30 s - LAD-R2",,,4420262,W&H,8,,,,No Min,4,4
 "Timer LAD-R4/10 ... 180 s, abfv.",,,4420286,W&H,8,,,,No Min,4,4
@@ -2624,7 +2620,6 @@ TRANSFORMER/2000VA/400V:230V,60154838,,,,1,1,0,,No Min,1,1
 TRANSFORMER/200VA/400V:24V,,,,,1,0,,,No Min,1,1
 Transformers Colling Fan,60032194,,,,0,0,,,No Min,1,1
 TRANSMITTER AT065,,,,,5,0,,,No Min,1,1
-Transverse Auxiliary Switch 3RV2901-2E,,,05002.02.3049,Compound,1,0,,,No Min,1,1
 Traversing Motor Unit Kundig,60156716,6360287,D-2400,W&H,1,1,,,No Min,3,3
 Trigger Card I902S/TMS,60057567,6230375,35031314,W&H,90,0,,,No Min,4,4
 Tripping Unit NZM2/3,,,35017695,W&H,5,0,,,No Min,5,5
