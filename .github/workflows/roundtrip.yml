@@ -120,6 +120,13 @@ jobs:
           print(f'workbook: {wb}')
           PY
 
+      - name: Backup pre-bake workbook (90 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: pre-bake-workbook-${{ github.run_number }}
+          path: workbook/
+          retention-days: 90
+
       - name: Bake draft stock into a copy
         id: bake
         env:
