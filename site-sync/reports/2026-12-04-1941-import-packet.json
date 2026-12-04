@@ -1,0 +1,38 @@
+{
+  "run_id": "2026-12-04-1941",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-04T19:41:27.178894+00:00",
+  "commands": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "9388d866-c084-5cad-9c4f-a0bab812710d",
+            "field": "machines",
+            "before": [
+              {
+                "id": "Compound",
+                "pcs": 2
+              },
+              {
+                "id": "Bimec S04",
+                "pcs": 7
+              }
+            ],
+            "after": [
+              {
+                "id": "Compound",
+                "pcs": 3
+              },
+              {
+                "id": "Bimec S04",
+                "pcs": 7
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
