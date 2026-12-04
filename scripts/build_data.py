@@ -268,6 +268,13 @@ def load_stock_changes():
     if path is None:
         return []
     try:
+        wb_src = find_workbook()
+        if wb_src and os.path.exists(wb_src) and (os.path.getmtime(wb_src) - path.stat().st_mtime) > 60:
+            print(f'WARNING: skipping stale {path.name} (older than workbook)', file=sys.stderr)
+            return []
+    except Exception:
+        pass
+    try:
         raw = json.loads(path.read_text(encoding='utf-8-sig'))
     except Exception as e:
         print(f'WARNING: could not read {path.name}: {e}', file=sys.stderr)
