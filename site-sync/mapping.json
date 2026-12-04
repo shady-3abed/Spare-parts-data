@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T16:20:35.924744+00:00",
+  "updated": "2026-12-04T18:32:22.092650+00:00",
   "items": {
     "3 SB 3420 - 0B|35005573": {
       "siteId": "e586fd80-c867-5247-bb84-047bcaaef0c4",
@@ -612,7 +612,7 @@
     },
     "60003410": {
       "siteId": "31c95771-cd9c-5239-b664-7d7d907f79cf",
-      "name": "Schmersal AZM 170SK-11/02ZK-2197"
+      "name": "Safety Lock AZM 170SK-11/02ZK-2197-24VAC/DC"
     },
     "60003425": {
       "siteId": "32e6ea7a-0edb-51dc-a5ce-67200a4207d6",
@@ -2663,8 +2663,8 @@
       "name": "Key Switch 3SB3000 - 4LD21"
     },
     "60084195": {
-      "siteId": "b214cf44-e595-5d2b-b4bd-0ef936b2bb24",
-      "name": "Contact NC 3SB3400 - 0C"
+      "siteId": "2ff26abd-a81e-48a8-a8bb-d2b06a1cbb36",
+      "name": "Contact NC 3SB3400-0C"
     },
     "60084196": {
       "siteId": "7d7250a4-e253-5065-9dec-0d1b336fcc29",
@@ -6003,7 +6003,7 @@
       "name": "C.B 5SY6206-8/6A"
     },
     "C.B 5SY6306-7|": {
-      "siteId": "1c800f28-22c4-44d0-a986-cf3b55c790d5",
+      "siteId": "ee2ff651-d190-479d-95b7-3c42c851159e",
       "name": "C.B 5SY6306-7"
     },
     "C.B A9D32606/6A|882144326": {
@@ -6533,10 +6533,6 @@
     "Contact Insert|4140040": {
       "siteId": "b77a2157-2105-5aa8-9677-2282d89865ed",
       "name": "Contact Insert"
-    },
-    "Contact NC 3SB3400-0C|": {
-      "siteId": "2ff26abd-a81e-48a8-a8bb-d2b06a1cbb36",
-      "name": "Contact NC 3SB3400-0C"
     },
     "Contactor 3RT1015-1BB41|": {
       "siteId": "5f668f01-138e-4ba8-ba63-64b51182cce5",
@@ -8170,9 +8166,9 @@
       "siteId": "7e4e0960-a8f6-4371-8316-097c750c0480",
       "name": "Memory Card 6ES7 953-8LG20-0AA0"
     },
-    "Memory Card 6ES7953-8LG20-0AA0|878004738": {
-      "siteId": "e710ccac-877b-5fda-b089-f4f38e82dbf6",
-      "name": "Memory Card 6ES7953-8LG20-0AA0"
+    "Memory Card 6ES7 953-8LG20-0AA0|878004738": {
+      "siteId": "7e4e0960-a8f6-4371-8316-097c750c0480",
+      "name": "Memory Card 6ES7 953-8LG20-0AA0"
     },
     "Memory Card 6ES7954-8LC01-0AA0|35602328": {
       "siteId": "194d5efe-0afa-5e2a-ad5a-31d52566dc17",
@@ -8494,8 +8490,8 @@
       "siteId": "e860336c-249e-45f9-a502-69ee75ca55da",
       "name": "Motor M2AA090LD-4 (1.5KW)"
     },
-    "Motor MKH831B04/345KW|": {
-      "siteId": "365f68a8-6728-4347-9e75-1d36904809dc",
+    "Motor MKH831B04/345KW|90191455": {
+      "siteId": "6c2041c3-6d5a-5d4d-9f0e-677f1e48f68f",
       "name": "Motor MKH831B04/345KW"
     },
     "Motor Power Cable|913750083": {
@@ -9410,10 +9406,6 @@
       "siteId": "3b2a5c62-c80a-59bd-a57e-dd1603d231e6",
       "name": "Safety Line DNSL-R7"
     },
-    "Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC|5028323": {
-      "siteId": "d1cfff7d-337d-5357-983c-49709c1e3c3f",
-      "name": "Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC"
-    },
     "Safety Module PILZ 772170|": {
       "siteId": "9d498f38-94d6-4992-843a-530a0cfa4ed1",
       "name": "Safety Module PILZ 772170"
@@ -9557,10 +9549,6 @@
     "Siba 63 A / Ultra Rapid|35018096": {
       "siteId": "353c86f8-6a4d-5584-93c1-cf7e4fefcddf",
       "name": "Siba 63 A / Ultra Rapid"
-    },
-    "Siemens Current Transformer 4NC5112-2BC20|": {
-      "siteId": "efe14654-f97d-42d5-8d20-0c3c3a981dbd",
-      "name": "Siemens Current Transformer 4NC5112-2BC20"
     },
     "Siemens SSR 3RF2350-3AA04|": {
       "siteId": "dc9c4982-50c0-492f-8359-9baecdb18748",
@@ -10286,10 +10274,6 @@
       "siteId": "e02bd869-7209-4ed9-801d-b9f8e503ea74",
       "name": "Transformer USTE 2500/2X115"
     },
-    "Transverse Auxiliary Switch 3RV2901-2E|05002.02.3049": {
-      "siteId": "3163bb42-c5ea-55f5-b2fb-0e73a17a96a5",
-      "name": "Transverse Auxiliary Switch 3RV2901-2E"
-    },
     "Tripping Unit NZM2/3|35017695": {
       "siteId": "93119da5-3092-5f6a-8c72-ae7fd17ce544",
       "name": "Tripping Unit NZM2/3"
@@ -10917,10 +10901,6 @@
     "thermostat|NSYCCOTHC": {
       "siteId": "7f704c40-12d6-51c0-90d1-1a148f2b1a1c",
       "name": "thermostat"
-    },
-    "threephase motor MKH831B04|90191455": {
-      "siteId": "6c2041c3-6d5a-5d4d-9f0e-677f1e48f68f",
-      "name": "threephase motor MKH831B04"
     },
     "transformer|35042193": {
       "siteId": "617bd826-c348-54c5-b1a1-07e87b36493a",

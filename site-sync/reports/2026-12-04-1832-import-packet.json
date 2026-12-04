@@ -1,0 +1,55 @@
+{
+  "run_id": "2026-12-04-1832",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-04T18:32:22.090403+00:00",
+  "commands": [
+    {
+      "action": "add",
+      "payload": {
+        "item": {
+          "id": "ee2ff651-d190-479d-95b7-3c42c851159e",
+          "name": "C.B 5SY6306-7",
+          "newSap": [],
+          "aliases": [],
+          "stock": 0,
+          "ext": 0,
+          "min": null,
+          "machines": [
+            {
+              "id": "Bimec S01",
+              "pcs": 1
+            }
+          ],
+          "criticality": null,
+          "leadDays": null,
+          "warehouse": "",
+          "rack": "",
+          "bin": "",
+          "successor": "",
+          "prNo": "",
+          "cls": "",
+          "codeFamilies": {}
+        }
+      }
+    },
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "6c2041c3-6d5a-5d4d-9f0e-677f1e48f68f",
+            "field": "name",
+            "before": "threephase motor MKH831B04",
+            "after": "Motor MKH831B04/345KW"
+          },
+          {
+            "itemId": "ee2ff651-d190-479d-95b7-3c42c851159e",
+            "field": "stock",
+            "before": 0,
+            "after": 0
+          }
+        ]
+      }
+    }
+  ]
+}

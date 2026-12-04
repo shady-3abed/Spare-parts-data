@@ -1,0 +1,223 @@
+{
+  "run_id": "2026-12-04-1832",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-04T18:32:22.090403+00:00",
+  "data_generated": "2026-12-04",
+  "owner_version_before": 417,
+  "owner_generation_before": 37,
+  "owner_version_after": 419,
+  "owner_generation_after": 37,
+  "matched": 2722,
+  "new": 1,
+  "adds": [
+    {
+      "key": "C.B 5SY6306-7|",
+      "name": "C.B 5SY6306-7",
+      "item_id": "ee2ff651-d190-479d-95b7-3c42c851159e"
+    }
+  ],
+  "import_change_count": 2,
+  "import_changes_by_field": {
+    "name": 1,
+    "stock": 1
+  },
+  "import_chunk_count": 1,
+  "skipped": [
+    {
+      "key": "60003410",
+      "name": "Safety Lock AZM 170SK-11/02ZK-2197-24VAC/DC",
+      "reason": "code-conflict-family"
+    },
+    {
+      "key": "60046541",
+      "name": "Auxiliary Contact 3RV2901-2E",
+      "reason": "code-conflict-family"
+    },
+    {
+      "key": "Auxiliary Contact 3RV2901-1E|35072320",
+      "name": "Auxiliary Contact 3RV2901-1E",
+      "reason": "collision-different-part"
+    },
+    {
+      "key": "Lamp Holder 3SU1401-1BB60-3AA0|35081443",
+      "name": "Lamp Holder 3SU1401-1BB60-3AA0",
+      "reason": "collision-different-part"
+    },
+    {
+      "key": "RC Element 3RT2916-1CB00|35051259",
+      "name": "RC Element 3RT2916-1CB00",
+      "reason": "collision-different-part"
+    },
+    {
+      "key": "Thermal 3RV2011-0EA15|35043885",
+      "name": "Thermal 3RV2011-0EA15",
+      "reason": "collision-different-part"
+    }
+  ],
+  "folded": [
+    {
+      "keep": "Contactor 3RT2017-2BB41|35051022",
+      "absorb": "Contactor 3RT2017-2BB41|",
+      "site_id": "810cdb1a-8683-5627-b385-2a085d617965"
+    },
+    {
+      "keep": "Memory Card 6ES7 953-8LG20-0AA0|",
+      "absorb": "Memory Card 6ES7 953-8LG20-0AA0|878004738",
+      "site_id": "7e4e0960-a8f6-4371-8316-097c750c0480"
+    }
+  ],
+  "stale_mappings": [
+    "60084195",
+    "Auxiliary Contact 3RV2901-1E|35072320",
+    "C.B 5SY6306-7|",
+    "Lamp Holder 3SU1401-1BB60-3AA0|35081443",
+    "RC Element 3RT2916-1CB00|35051259",
+    "Thermal 3RV2011-0EA15|35043885"
+  ],
+  "field_problems": {},
+  "site_only_items": [
+    {
+      "id": "3163bb42-c5ea-55f5-b2fb-0e73a17a96a5",
+      "name": "Transverse Auxiliary Switch 3RV2901-2E"
+    },
+    {
+      "id": "365f68a8-6728-4347-9e75-1d36904809dc",
+      "name": "Motor MKH831B04/345KW"
+    },
+    {
+      "id": "d1cfff7d-337d-5357-983c-49709c1e3c3f",
+      "name": "Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC"
+    },
+    {
+      "id": "efe14654-f97d-42d5-8d20-0c3c3a981dbd",
+      "name": "Siemens Current Transformer 4NC5112-2BC20"
+    }
+  ],
+  "site_only_links": [
+    {
+      "site_id": "42478a41-d3a9-5c14-b5e7-a10784190ae1",
+      "name": "Auxiliary overload 3RV2901-1E",
+      "machine": "Novo",
+      "pcs": 15
+    },
+    {
+      "site_id": "f105932c-fa78-52e3-847d-8af59fbbd72e",
+      "name": "C.B 5SY6306-7/6 A",
+      "machine": "Bimec S01",
+      "pcs": 1
+    },
+    {
+      "site_id": "a3af1079-961e-56e6-b8ab-c5960b63b392",
+      "name": "Led Lamp 3SU1401-1BB60-3AA0",
+      "machine": "PE02",
+      "pcs": 22
+    },
+    {
+      "site_id": "a3af1079-961e-56e6-b8ab-c5960b63b392",
+      "name": "Led Lamp 3SU1401-1BB60-3AA0",
+      "machine": "Mdo3",
+      "pcs": 23
+    },
+    {
+      "site_id": "a3af1079-961e-56e6-b8ab-c5960b63b392",
+      "name": "Led Lamp 3SU1401-1BB60-3AA0",
+      "machine": "Novo",
+      "pcs": 5
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Vista1",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Vista2",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Mira1",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Mira2",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Novo",
+      "pcs": 20
+    },
+    {
+      "site_id": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
+      "name": "Thermal 3RV2011-0EA15/0.28-0.4A",
+      "machine": "Mira1",
+      "pcs": 1
+    },
+    {
+      "site_id": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
+      "name": "Thermal 3RV2011-0EA15/0.28-0.4A",
+      "machine": "Mira2",
+      "pcs": 1
+    }
+  ],
+  "clean": false,
+  "published": false,
+  "errors": [],
+  "packet": [
+    {
+      "action": "add",
+      "payload": {
+        "item": {
+          "id": "ee2ff651-d190-479d-95b7-3c42c851159e",
+          "name": "C.B 5SY6306-7",
+          "newSap": [],
+          "aliases": [],
+          "stock": 0,
+          "ext": 0,
+          "min": null,
+          "machines": [
+            {
+              "id": "Bimec S01",
+              "pcs": 1
+            }
+          ],
+          "criticality": null,
+          "leadDays": null,
+          "warehouse": "",
+          "rack": "",
+          "bin": "",
+          "successor": "",
+          "prNo": "",
+          "cls": "",
+          "codeFamilies": {}
+        }
+      }
+    },
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "6c2041c3-6d5a-5d4d-9f0e-677f1e48f68f",
+            "field": "name",
+            "before": "threephase motor MKH831B04",
+            "after": "Motor MKH831B04/345KW"
+          },
+          {
+            "itemId": "ee2ff651-d190-479d-95b7-3c42c851159e",
+            "field": "stock",
+            "before": 0,
+            "after": 0
+          }
+        ]
+      }
+    }
+  ]
+}
