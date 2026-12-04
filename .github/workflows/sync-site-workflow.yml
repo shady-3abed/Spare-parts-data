@@ -56,6 +56,11 @@ on:
         description: 'dry-run (تقرير فقط، لا كتابة) أو apply (تنفيذ + نشر لو نظيف)'
         required: true
         default: 'dry-run'
+      prune:
+        description: 'حذف الأصناف غير الموجودة في الشيت (يدوي فقط مع apply، بحد أقصى 30 صنف)'
+        type: boolean
+        required: false
+        default: false
         type: choice
         options:
           - dry-run
@@ -163,7 +168,11 @@ jobs:
           SUPABASE_SYNC_PASSWORD: ${{ secrets.SUPABASE_SYNC_PASSWORD }}
         run: |
           if ([ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" = "apply" ]) || [ "${{ github.event_name }}" = "push" ]; then
-            python scripts/sync_site.py --apply --out-dir site-sync
+            PRUNE_FLAG=""
+            if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.prune }}" = "true" ]; then
+              PRUNE_FLAG="--prune --prune-max 30"
+            fi
+            python scripts/sync_site.py --apply $PRUNE_FLAG --out-dir site-sync
           else
             python scripts/sync_site.py --dry-run --out-dir site-sync
           fi
