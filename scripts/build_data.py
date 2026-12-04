@@ -616,7 +616,7 @@ def main():
                    for r in list(ws.iter_rows(values_only=True))[1:] if r[0] is not None]
 
     data = {
-        'workbook_sha256': hashlib.sha256(open(wb_path, 'rb').read()).hexdigest()[:16] if 'wb_path' in locals() and os.path.exists(wb_path) else None,
+        'workbook_sha256': hashlib.sha256(open(src, 'rb').read()).hexdigest()[:16] if src and os.path.exists(src) else None,
         'generated': date.today().isoformat(),
         'dashboard_meta': dashboard_meta(wb),
         'machines': MACHINES,
