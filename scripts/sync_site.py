@@ -1303,7 +1303,7 @@ def write_reports(out_dir, plan, run_id, mode, version_before,
     return reports_dir / f'{run_id}.md'
 
 
-def execute_apply(sb, plan, owner, out_dir, run_id):
+def execute_apply(sb, plan, owner, out_dir, run_id, prune=False, prune_max=30):
     """Execute the plan: safety backup, adds, import chunks, publish iff
     clean. Returns (version_after, generation_after, errors)."""
     version = owner['state']['version']
