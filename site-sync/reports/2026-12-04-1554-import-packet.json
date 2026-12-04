@@ -1,0 +1,13 @@
+{
+  "run_id": "2026-12-04-1554",
+  "mode": "dry-run",
+  "generated_at_utc": "2026-12-04T15:55:02.964528+00:00",
+  "commands": [
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 34
+      }
+    }
+  ]
+}
