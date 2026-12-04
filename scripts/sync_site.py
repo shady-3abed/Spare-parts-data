@@ -1444,7 +1444,7 @@ def main(argv=None):
                          'write the report (DEFAULT; no writes)')
     ap.add_argument('--apply', action='store_true',
                     help='execute the sync (adds, imports, publish if clean)')
-  ap.add_argument('--prune', action='store_true',
+    ap.add_argument('--prune', action='store_true',
                     help='safely delete site-only items missing from workbook (manual only)')
     ap.add_argument('--prune-max', type=int, default=30,
                     help='max items allowed to be pruned in one run (default 30)')
