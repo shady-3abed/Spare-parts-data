@@ -1,0 +1,46 @@
+{
+  "run_id": "2026-12-04-1950",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-04T19:51:02.725663+00:00",
+  "commands": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "31c95771-cd9c-5239-b664-7d7d907f79cf",
+            "field": "codeFamilies",
+            "before": null,
+            "after": {
+              "other:Compound Code": [
+                "5028323"
+              ]
+            }
+          },
+          {
+            "itemId": "31c95771-cd9c-5239-b664-7d7d907f79cf",
+            "field": "machines",
+            "before": [
+              {
+                "id": "Compound",
+                "pcs": 1
+              }
+            ],
+            "after": [
+              {
+                "id": "Compound",
+                "pcs": 2
+              }
+            ]
+          },
+          {
+            "itemId": "31c95771-cd9c-5239-b664-7d7d907f79cf",
+            "field": "name",
+            "before": "Schmersal AZM 170SK-11/02ZK-2197",
+            "after": "Safety Lock AZM 170SK-11/02ZK-2197-24VAC/DC"
+          }
+        ]
+      }
+    }
+  ]
+}
