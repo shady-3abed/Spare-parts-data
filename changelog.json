@@ -2,6 +2,17 @@
   {
     "date": "2026-12-04",
     "items": 2732,
+    "alerts": 2001,
+    "added": [],
+    "critical": [],
+    "resolved": [],
+    "stock_changes": [],
+    "removed": [],
+    "note": ""
+  },
+  {
+    "date": "2026-12-04",
+    "items": 2732,
     "alerts": 2000,
     "added": [
       {

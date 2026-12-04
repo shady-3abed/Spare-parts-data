@@ -168,7 +168,7 @@ C.B NXB-63-2P-C63A,,,,20,0,,,No Min,,2
 C.B SIEMENS 5SY6-116-7/16A,60037473,35021687,W&H,20,0,,,No Min,,7
 Connecting Cable,60154004,35081912,W&H,20,0,,,No Min,12557080,1
 Connecting Cable l=4m,,35007303,W&H,20,0,,,No Min,,2
-Contactor 3RT2017-2BB41,,35051022,W&H,20,0,,,No Min,,6
+Contactor 3RT2017-2BB41,,35051022,W&H,20,0,0,,No Min,,6
 Contactor CAD 32 BL,,4215318,W&H,20,0,,,No Min,,5
 E.M Pull Wire Switch ZQ-700-11,60002791,35062945,W&H,20,0,2,,No Min,,5
 "Frequency Converter F5 / 1,5kW / 09F5C1B-3A0A",60002787,35040625,W&H,20,0,1,,No Min,,5
@@ -1128,6 +1128,7 @@ Contactor 3RT1015-1BB41,,,,2,0,,,No Min,,1
 Contactor 3RT1046-1BB40,60024660,35009492,W&H,2,0,,,No Min,,2
 Contactor 3RT1066 6AP36,60027176,,,2,0,0,,No Min,,1
 Contactor 3RT2017-1AP01,,878012492,Kampf,2,0,0,,No Min,,2
+Contactor 3RT2017-2BB41,,,,2,0,0,,No Min,,2
 Contactor 3RT2024-2FB40,,05002.02.3060,Compound,2,0,,,No Min,,1
 Contactor 3RT2026-2AP00 + 3RH2911-2HA,,,,2,0,,,No Min,,1
 Contactor 3RT2028-1AL24,60170255,882122593,Kampf,2,0,0,,No Min,,2
@@ -1666,7 +1667,7 @@ Male Socket MURR 7000-14581-0000000,,882090793,Kampf,1,0,0,,No Min,,1
 MCP 5SY4516-8,,,,1,0,,,No Min,,1
 Memory 5CFCRD0512-06,,,,1,0,,,No Min,,1
 Memory Card 6ES7 953-8LG11-0AA0,,,,1,0,,,No Min,,1
-Memory Card 6ES7 953-8LG20-0AA0,,,,1,0,,,No Min,,1
+Memory Card 6ES7 953-8LG20-0AA0,,,,1,0,0,,No Min,,1
 Memory Card 6ES7953-8LM31-0AA0,60048266,878007617,Kampf,1,0,2,,No Min,,1
 Memory Card 6ES7954-8LC01-0AA0,,35602328,P.S,1,0,,,No Min,,1
 Memory Card 6SL3054-0EJ00-1BA0,60039832,882090786,Kampf,1,0,1,,No Min,,1
