@@ -60,7 +60,7 @@ permissions:
 
 # One bake at a time — two concurrent bakes could push conflicting commits.
 concurrency:
-  group: roundtrip-workbook
+  group: spare-parts-data-main
   cancel-in-progress: false
 
 jobs:
@@ -76,7 +76,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install openpyxl
+        run: pip install openpyxl==3.1.5
 
       - name: Check setup (secrets + variable)
         # NOTE: secrets.* cannot be used in an if: expression (GitHub rejects

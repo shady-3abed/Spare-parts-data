@@ -7,6 +7,10 @@ name: Update dashboard data
       - 'workbook/**'
   workflow_dispatch:
 
+concurrency:
+  group: spare-parts-data-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -23,7 +27,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install openpyxl pandas
+        run: pip install openpyxl==3.1.5 pandas==2.2.3
 
       - name: Regenerate website_data.json
         run: python scripts/build_data.py
