@@ -1396,7 +1396,7 @@ def execute_apply(sb, plan, owner, out_dir, run_id, prune=False, prune_max=30):
     return version, generation, errors
 
 
-def apply_with_retry(sb, plan_builder, out_dir, run_id):
+def apply_with_retry(sb, plan_builder, out_dir, run_id, prune=False, prune_max=30):
     """Run the apply phase; on STALE_VERSION or an unknown command outcome,
     re-read the owner state and rebuild the plan once (already-executed
     commands are reflected in the fresh state, so they are not repeated).
