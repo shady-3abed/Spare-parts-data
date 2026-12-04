@@ -50,21 +50,21 @@ on:
   push:
     paths:
       - 'workbook/**'
-  workflow_dispatch:
+ workflow_dispatch:
     inputs:
       mode:
         description: 'dry-run (تقرير فقط، لا كتابة) أو apply (تنفيذ + نشر لو نظيف)'
         required: true
         default: 'dry-run'
+        type: choice
+        options:
+          - dry-run
+          - apply
       prune:
         description: 'حذف الأصناف غير الموجودة في الشيت (يدوي فقط مع apply، بحد أقصى 30 صنف)'
         type: boolean
         required: false
         default: false
-        type: choice
-        options:
-          - dry-run
-          - apply
 
 permissions:
   contents: write
