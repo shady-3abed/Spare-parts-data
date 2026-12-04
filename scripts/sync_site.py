@@ -469,7 +469,7 @@ def match_items(desired, site, mapping, resolutions):
     folded lists {keep, absorb, site_id} same-part folds, and stale lists
     mapping.json keys whose site item is gone or no longer matches.
     """
-    matches, skipped, stale = {}, {}, {}
+    matches, skipped, stale = {}, {}, []
     for d in desired:
         key = d['key']
         via = None
