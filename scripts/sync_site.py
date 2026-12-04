@@ -1575,7 +1575,8 @@ def main(argv=None):
     try:
         plan, version_before, generation_before, version_after, \
             generation_after, errors = apply_with_retry(
-                sb, plan_builder, args.out_dir, run_id)
+                sb, plan_builder, args.out_dir, run_id,
+                prune=args.prune, prune_max=args.prune_max)
     except (SyncError, ServerRejected) as e:
         print(f'ERROR: apply failed: {e}', file=sys.stderr)
         return 2
