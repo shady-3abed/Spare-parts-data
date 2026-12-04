@@ -34,7 +34,23 @@ jobs:
 
       - name: Publish merges.json to repo root
         run: |
-          if [ -f workbook/merges.json ]; then cp workbook/merges.json merges.json; fi
+          python3 - << 'PY'
+          import json, pathlib
+          p_root, p_wb = pathlib.Path('merges.json'), pathlib.Path('workbook/merges.json')
+          merged, seen = [], set()
+          for p in (p_root, p_wb):
+              if p.exists():
+                  for entry in json.loads(p.read_text(encoding='utf-8')):
+                      key = (entry.get('keep', ''), entry.get('absorb', ''))
+                      if key not in seen:
+                          seen.add(key)
+                          merged.append(entry)
+          if merged:
+              txt = json.dumps(merged, ensure_ascii=False, indent=2) + '\n'
+              p_root.write_text(txt, encoding='utf-8')
+              if p_wb.parent.exists():
+                  p_wb.write_text(txt, encoding='utf-8')
+          PY
           
       - name: Commit updated data
         run: |
