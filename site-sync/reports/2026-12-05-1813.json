@@ -1,0 +1,39 @@
+{
+  "run_id": "2026-12-05-1813",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-05T18:13:13.913404+00:00",
+  "data_generated": "2026-12-05",
+  "owner_version_before": 435,
+  "owner_generation_before": 45,
+  "owner_version_after": 436,
+  "owner_generation_after": 46,
+  "matched": 2720,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 0,
+  "import_changes_by_field": {},
+  "import_chunk_count": 0,
+  "skipped": [],
+  "folded": [
+    {
+      "keep": "Memory Card 6ES7 953-8LG20-0AA0|",
+      "absorb": "Memory Card 6ES7 953-8LG20-0AA0|878004738",
+      "site_id": "7e4e0960-a8f6-4371-8316-097c750c0480"
+    }
+  ],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 45
+      }
+    }
+  ]
+}

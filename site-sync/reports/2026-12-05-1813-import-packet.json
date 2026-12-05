@@ -1,0 +1,13 @@
+{
+  "run_id": "2026-12-05-1813",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-05T18:13:13.913404+00:00",
+  "commands": [
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 45
+      }
+    }
+  ]
+}
