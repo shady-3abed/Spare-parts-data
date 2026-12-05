@@ -101,7 +101,7 @@ def main():
                 s0 = prev2_idx[k].get("stock")
                 s1 = prev_idx[k].get("stock")
                 s2 = it.get("stock")
-                if s0 is not None and s1 is not None and s2 is not None and s0 != s1 and s2 == s0:
+                if s0 != s1 and s2 == s0:
                     oscillating.append((it.get("name", k), s0, s1, s2))
 
     lines = [
