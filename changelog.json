@@ -1,6 +1,43 @@
 [
   {
     "date": "2026-12-05",
+    "items": 2723,
+    "alerts": 1993,
+    "added": [
+      {
+        "name": "Thermal 3RV2011-0EA15/0.28-0.4A",
+        "newsap": "60172320"
+      }
+    ],
+    "critical": [],
+    "resolved": [],
+    "stock_changes": [],
+    "removed": [
+      {
+        "name": "Auxiliary Contact 3RV2901-1E",
+        "newsap": null
+      },
+      {
+        "name": "Lamp Holder 3SU1401-1BB60-3AA0",
+        "newsap": null
+      },
+      {
+        "name": "RC Element 3RT2916-1CB00",
+        "newsap": null
+      },
+      {
+        "name": "Thermal 3RV2011-0EA15",
+        "newsap": null
+      },
+      {
+        "name": "Thermal 3RV2011-0EA15/0.28-0.4A",
+        "newsap": null
+      }
+    ],
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
     "items": 2727,
     "alerts": 1997,
     "added": [],

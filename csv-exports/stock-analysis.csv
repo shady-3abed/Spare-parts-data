@@ -24,7 +24,7 @@
 60004272,Interface Module RM II,34,0,2,Critical
 60153702,Module X20 PS 9500,12,3,1,Healthy
 60153701,Module X20 BB 27,12,3,1,Healthy
-60084361,HUB Switch 0AC808,44,3,,No Min
+60084361,HUB Switch 0AC808,51,3,,No Min
 60002754,CPU X20 CP 0292,12,0,,No Min
 60158225,Pressue Switch R412010712-PM1,5,0,,No Min
 60153670,Adapter 0 AC 913.93,20,4,,No Min
@@ -160,7 +160,7 @@
 60057587,"Thermal 3RV2011-1EA15 / 2,8 - 4,0 A",70,0,,No Min
 60149320,"Thermal 3RV2011-0AA15/0,11-0,16A",14,0,,No Min
 4475220,Transformer ET 3500 CAN,10,0,,No Min
-60072904,C.B 5SY6306-7/6 A,25,9,,No Min
+60072904,C.B 5SY6306-7/6 A,26,9,,No Min
 60003198,Thermal 3RV2011-1DA15,20,0,,No Min
 60149321,C.B 5SY6140-6/40A,5,0,,No Min
 60003235,Earth Leakage 5SV3-344-6/40A/30mA,11,0,,No Min
@@ -189,7 +189,7 @@
 35072388,Vacuum Pump WL0R 100 L 2 IE3 H TS140/14359,3,0,,No Min
 60006035,Contact NC 3SB3420 - 0C,9,0,,No Min
 4410212,"Resistor 1,21 kOhm",24,0,,No Min
-60084195,Contact NC 3SB3400 - 0C,36,1,,No Min
+60084195,Contact NC 3SB3400-0C,39,1,,No Min
 60002757,Contact 2NO 3SB3400 - 0D,29,0,,No Min
 60157383,PC System Power Panel PP351 / 4 PP 350.0571-K03,9,0,,No Min
 60151598,Thermal 3RV2021-4DA15/ 18A-25A,24,2,,No Min
@@ -261,7 +261,7 @@
 60149427,C.B 5SY6310-7/ 10 A,25,0,,No Min
 60021805,Contactor 3RT2016-2BB42,275,8,,No Min
 60003167,Contactor 3RT2016-2BB41,406,5,,No Min
-60045782,"Thermal 3RV2011-0CA15/ 0,18-0,25 A",30,3,,No Min
+60045782,"Thermal 3RV2011-0CA15/ 0,18-0,25 A",31,3,,No Min
 60042132,Omron MY4 24VDC/5A,16,0,,No Min
 35004964,Fuse 16 A / Ultra Rapid,417,0,,No Min
 35004966,Fuse 25 A / Ultra Rapid,16,0,,No Min
@@ -598,7 +598,6 @@
 60148375,Magnetic Sensor Aventics R412022871,4,1,,No Min
 35090562,Motor SA47/DRN63M6/TH 0.12KW,2,0,,No Min
 60148133,Safety Relay LG 5929.60/61,2,0,,No Min
-60020438,-,0,2,,No Min
 35080822,VT,2,0,,No Min
 60003683,Safety Relay SRB-E-301MC,8,0,,No Min
 35039290,Frequency Converter F5/22KW,3,0,,No Min
@@ -645,7 +644,7 @@
 35081474,Signal Lamp,2,0,,No Min
 35078328,Push Button,33,0,,No Min
 35094386,Gear Limit Switch 51_75_BM_299_P,2,0,,No Min
-35081443,Lamp Holder 3SU1401-1BB60-3AA0,50,0,,No Min
+60058360,Led Lamp 3SU1401-1BB60-3AA0,63,0,,No Min
 35081484,NO Contact 3SU1400-1AA10-3DA0,24,0,,No Min
 35089563,circular connector,1,0,,No Min
 35096603,Blower,1,0,,No Min
@@ -676,7 +675,7 @@
 60006032,NO Contact 3SU1400-1AA10-3BA0,199,0,,No Min
 60058183,NC Contact 3SU1400-1AA10-3CA0,28,9,,No Min
 60174181,Haul-Off Operator Station,6,0,,No Min
-60021781,Contactor 3RT2017-2BB41,20,0,,No Min
+35051022,Contactor 3RT2017-2BB41,20,0,,No Min
 35051048,Contactor 3RT2025-2BB40 7.5KW,3,0,,No Min
 5201966,Socket COM 991,4,0,,No Min
 35078126,Width Camera Belt,2,0,,No Min
@@ -799,7 +798,7 @@
 60125146,Magnetic Sensor BIMPST-AP6X-V1131,3,1,,No Min
 6235151,"Motor R17 DRE80M4BE1/TH/0,75 kW",32,0,,No Min
 60002688,Module 8 AC120.60-1,4,1,,No Min
-60153861,-,0,2,,No Min
+60153861,Module 8 AC120.60-1,1,2,,No Min
 60153794,"Converter 0,45kW / 1,0A",4,1,,No Min
 60153860,Measuring Amplifier IM34-11EX-1,36,2,,No Min
 60153820,Module AES-D-IO-2AI2AO2M12,13,3,,No Min
@@ -968,7 +967,7 @@
 2855986,Socket GDM 2011,140,0,,No Min
 4140113,Contact Housing 09 20 003 0301.02,8,0,,No Min
 35051036,connecting member,90,0,,No Min
-35051259,RC Element 3RT2916-1CB00,100,0,,No Min
+60003186,RC Module 3RT2916-1CB00,109,0,,No Min
 35052095,Motor Filter 7.5KW MURR 23220,47,0,,No Min
 60024058,Diode 3RT1916-1DG00,5,0,,No Min
 4142049,Socket T 3086-00/335396/5 pl.,8,0,,No Min
@@ -1071,7 +1070,6 @@
 60002894,Valve Unit Controller 7XV124.50-61,8,1,,No Min
 60172835,Valve Unit VTS HF04 (10),4,0,,No Min
 35042421,position indicator,16,0,,No Min
-60002684,HUB Switch 8x 10/100TX/AC808,5,0,,No Min
 60142644,OP 5PP320.1505-K12,2,2,,No Min
 4422582,Memory Card 9 A0 015.05 /128 MB,8,0,,No Min
 35019321,Bushing Adapter,8,0,,No Min
@@ -1166,7 +1164,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60149314,Interface Module X20 IF 10E1-1,1,0,,No Min
 60050581,"Load Cell LK1/600N-WH- 0,07...0,1mm",4,0,,No Min
 60153315,Rexroth Torque Motor R911298798,1,0,,No Min
-60002739,-,0,1,,No Min
 60080989,Photoelectric Sensor FT328I.X3/4P-M12,2,3,,No Min
 60153348,Direct Current Motor,1,0,,No Min
 35093818,Switching Device,3,0,,No Min
@@ -1327,7 +1324,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 35077057,Bus Cable,1,0,,No Min
 35007587,Mouse Logitech Pilot Optical USB/PS2,1,0,,No Min
 35072317,Thermal 3RV2811-1JD10/10A,12,0,,No Min
-35072320,Auxiliary Contact 3RV2901-1E,15,0,,No Min
+60085473,Auxiliary overload 3RV2901-1E,16,29,,No Min
 35073519,UPS USV 20000-WH/DR2 - 20 kVA/KW,1,0,,No Min
 35072316,Thermal 3RV2811-1GD10/6.3A,1,0,,No Min
 35072318,Thermal 3RV2811-1KD10/12.5A,1,0,,No Min
@@ -1406,7 +1403,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60002216,SSR RM1A48D75,25,0,,No Min
 [No Code],SSR SK 501-400-AL-SL,2,0,,No Min
 60004559,Contactor 3RH2140-2BB40,2,0,,No Min
-60045778,Contactor 3RT2017-2BB41,11,2,,No Min
+[No Code],Contactor 3RT2017-2BB41,1,0,,No Min
 [No Code],Contactor 3RT2035-3AP00,4,0,,No Min
 60048044,Surge Suppressor 3RT2926-1BD00,7,0,,No Min
 [No Code],Surge Suppressor 3RT2936-1BD00,6,0,,No Min
@@ -1423,9 +1420,8 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60006726,Thermal 3RV2021-4DA10/18-25A,2,0,,No Min
 60006725,Thermal 3RV2021-4AA10/11A-16A,2,0,,No Min
 [No Code],Auxiliary overload 3RV2901-1F,7,0,,No Min
-60046541,Auxiliary Contact 3RV2901-2E,9,0,,No Min
+60046541,Auxiliary Contact 3RV2901-2E,10,0,,No Min
 [No Code],Auxiliary overload 3RV2901-2F,9,0,,No Min
-60085473,Auxiliary overload 3RV2901-1E,1,29,,No Min
 60030382,CPU 6ES7315-2EH14-0AB0,1,0,,No Min
 60068080,Memory Card 6ES7953-8LJ31-0AA0,2,0,,No Min
 60029205,Module PROFIBUS 6ES7158-0AD01-0XA0,1,0,,No Min
@@ -1505,7 +1501,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],"sealing kit PG21 3x8mm DIX 21380, 53621380",1,0,,No Min
 [No Code],"temperature resistant cable 7*0,75 mm²",1,0,,No Min
 [No Code],Thermal 3RV2021-1JA20/7-10A,1,0,,No Min
-[No Code],Transverse Auxiliary Switch 3RV2901-2E,1,0,,No Min
 [No Code],Time Relay 3RP1531-2AP30,1,0,,No Min
 [No Code],Indicator Light 3SB32 44-6AA40-0CC0,1,0,,No Min
 [No Code],Contactor 3RT2024-2FB40,2,0,,No Min
@@ -1575,21 +1570,19 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60003713,Sensor PE-FU VARIKONTM 0J500-M1K-E23,1,1,,No Min
 [No Code],cable box EVC006,1,0,,No Min
 [No Code],frequency converter MX-multipro-4L-315/4,1,0,,No Min
-[No Code],threephase motor MKH831B04,1,0,,No Min
 60085096,STEPPER MOTOR DRIVER SMCI47-S-2,1,1,,No Min
 60154888,Positioning Sensor BIP CD2-B014-01-EP02,1,1,,No Min
 [No Code],Stepping motor Nanotec type AS8918M9504-KGAL/2.18V/9.5A,1,0,,No Min
 [No Code],"Industrial connector, M17/STA 880 NN00 86 055A 000",1,0,,No Min
 [No Code],Plug connector BKS-S113-RT13,1,0,,No Min
 [No Code],Plug connector BCC M313-0000-10-001-PX0334-050,1,0,,No Min
-[No Code],Safety Locking/AZM 170SK-11/02ZK-2197-24VAC/DC,1,0,,No Min
+60003410,Safety Lock AZM 170SK-11/02ZK-2197-24VAC/DC,2,1,,No Min
 60004322,"Thermocouple Fe-CuNi, Type ""J""/GF 7012.1.FK-J.i.8.W.18.VK-17.3000.A.400°C",1,0,,No Min
 [No Code],Actuating Magnet for Safety Sensor BNS 16,1,0,,No Min
 60154857,Pressure transducer CERABAR T PMC 131,1,1,,No Min
 [No Code],"Gear Motor/0.09 kW, 220-240/380-415V type SN 6 FH",1,0,,No Min
 [No Code],Motor 1LE1003-1BB23-3CB4-Z/4KW/1460RPM,2,0,,No Min
 [No Code],Electrical switch/2NO/20A,1,0,,No Min
-60003410,Schmersal AZM 170SK-11/02ZK-2197,1,1,,No Min
 60007170,Terminal Module 6ES7193 4CD30 0AA0,12,0,,No Min
 60002845,INTERFACE 6ES7151 1AA05 0AB0 SIEMENS,0,1,,No Min
 60055484,SIE. 6ES7 138-4CA00-0AA0 / PM-E,0,0,,No Min
@@ -1809,7 +1802,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Rittal Fuse Base SV3433.010,1,0,,No Min
 [No Code],Eaton Thermal PKZM0/1.6-2.5A,1,0,,No Min
 [No Code],Eaton Thermal PKZM0/4-6.3A,1,0,,No Min
-[No Code],Siemens Current Transformer 4NC5112-2BC20,1,0,,No Min
 [No Code],Moeller C.B FI-40/4/003,2,0,,No Min
 [No Code],Moeller Contact FIP-XHI11,2,0,,No Min
 [No Code],Siemens SSR 3RF2350-3AA04,4,0,,No Min
@@ -2023,7 +2015,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 913501416,Signal Light XVB-C36,1,0,,No Min
 913501420,Signal Light DL1-BLB,1,0,,No Min
 60085385,Sensor OsiSense XS8C2A1PCM12,9,3,,No Min
-[No Code],Motor Actuator,0,0,,No Min
 60151110,control stand DO2001,0,1,,No Min
 930018794,voltage converter MURR 24/5V,0,0,,No Min
 [No Code],Safety Controller Sick,1,0,,No Min
@@ -2038,7 +2029,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60148100,Sensor Edge FX5030 Cable,3,0,,No Min
 910511172,MURR Plug 24V DC 4A,8,0,,No Min
 60026942,BOBBIN MSFG-24DC/42AC-OD 34411 FESTO,0,5,,No Min
-913622355,HUB Switch 8x 10/100TX/AC808,1,0,,No Min
 60005236,Connector Turck VB2-FKM/FSM/FKM 57/S832,2,2,,No Min
 60137152,X2X Link Cable X67CA0X01.0002,2,0,,No Min
 60143684,SIMCO TRANSFORMER 220V/4KV/50HZ/93.30.91.2205,0,0,,No Min
@@ -2052,11 +2042,11 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60046259,Emergency Button ZB4-BS844,2,0,,No Min
 60046281,Blank legend ZBY9101,2,0,,No Min
 60053948,Button Fixer ZB4-BZ009,2,0,,No Min
-60056122,NC Contact ZBE-102,4,15,,No Min
+60056122,NC Contact ZBE-102,5,15,,No Min
 910503224,Limit Switch XCK-P106,2,0,,No Min
 913501302,Rittal Fan Filter SK 3322.200,1,0,,No Min
 913501301,Rittal Fan SK 3322.100,1,0,,No Min
-910995042,-,0,0,,No Min
+910995042,RC motor suppression RC 3BU,5,0,,No Min
 913750581,discharge Thunder ion 625MM,0,0,,No Min
 913702698,airheater Leister 5000/400VAC/5KW,3,0,,No Min
 60148378,Magnetic Sensor Turck BIM-IKT-AP6X-H1141-46210,2,0,,No Min
@@ -2071,7 +2061,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60174178,OPERATOR PANEL B&R AP 5230,1,0,,No Min
 913750099,Relay Wago 788-304,2,0,,No Min
 913623372,Drive Lenze I550-0.37 KW,1,0,,No Min
-913750395,-,0,0,,No Min
+913750395,Operating Panel 4PP15.C420-01,1,0,,No Min
 60143685,"Static Bar 4kV, 625/665 mm lan Wirkabstand 10-30 mm",6,0,,No Min
 913750432,Can Bus Cable,0,0,,No Min
 913750284,Motor Power Cable,0,0,,No Min
@@ -2265,12 +2255,10 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Power Supply Eurotek ET5935 WDR 20A,1,0,,No Min
 [No Code],Phoenix PLC-RSC- 24DC/21/2967060,5,0,,No Min
 60056638,Phoenix PLC-RSC- 24DC/21/2966171,64,8,,No Min
-60003186,RC Module 3RT2916-1CB00,9,0,,No Min
 [No Code],AUXILIARY CONTACT 3RH2911-2HA31,1,0,,No Min
 [No Code],Contactor 3RT2016-2AB01,3,0,,No Min
 [No Code],Contactor 3RT2015-2AB02,4,0,,No Min
 60005674,Door-Coupling Rotary 3RV2946-2B,1,0,,No Min
-[No Code],C.B 5SY6306-7,1,0,,No Min
 60023833,Thermal 3RV1021-4BA10 14-20A,1,0,,No Min
 60002331,Contact 3RV1901-1E,7,0,,No Min
 [No Code],Thermal 3RV1011-1DA10/2.2A-3.2A,2,0,,No Min
@@ -2307,7 +2295,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Fuse SIBA 50 063 08.6/6A,15,0,,No Min
 [No Code],PushButton 3SB3500-0AA11,8,0,,No Min
 [No Code],E-Stop 3SB3500-1HA20,1,0,,No Min
-[No Code],Contact NC 3SB3400-0C,3,0,,No Min
 60027151,Door Interlock 3LD2 213-0TK51,1,0,,No Min
 [No Code],Contact 2NO 3LD9200-6C,1,0,,No Min
 60021089,Relay G2R-2-SN 230V,2,0,,No Min
@@ -2344,7 +2331,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],AntiStatic Bar Fraser 3024,1,0,,No Min
 60049749,VIPA 900-2H611,1,0,,No Min
 60149376,BINDER Brake 76 43113H00/205VDC/0.18A,1,0,,No Min
-[No Code],KENDRION Rectifier 32 07103B01,1,2,,No Min
+60148289,KENDRION Rectifier 32 07103B01,1,2,,No Min
 60085136,Linear Motor K2G20-24V-BR-08,2,4,,No Min
 60060149,SIKO ENCODER MAGNETIC STRIP MBR320-0001,2,0,,No Min
 60004666,SİKO MAGNETIC RING MRI01-0011,2,2,,No Min
@@ -2373,7 +2360,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Indicator Light 3SU1001-6AA20-0AA0,1,0,,No Min
 [No Code],Led Lamp 3SU1401-1BB20-3AA0,1,0,,No Min
 [No Code],Illuminated PushButton 3SU1001-0AB60-0AA0,13,0,,No Min
-60058360,Led Lamp 3SU1401-1BB60-3AA0,13,0,,No Min
 [No Code],PushButton 3SU1000-0AB20-0AA0,4,0,,No Min
 [No Code],Selector switch 3SU1002-2BM40-0AA0,12,0,,No Min
 60040423,Interface Module 6ES7155-6AU01-0CN0,5,1,,No Min
@@ -2474,6 +2460,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 60170255,Contactor 3RT2028-1AL24,2,0,,No Min
 60031464,Interface Module 6SL3100-0BE21-6AB0,2,0,,No Min
 60170256,Line Module 6SL3130-7TE21-6AA4,2,0,,No Min
+[No Code],Contactor 3RT2017-2BB41,1,0,,No Min
 60153356,Contactor 3RT2028-1BB44,2,0,,No Min
 60147895,Power Module 6SL3210-1PE21-8AL0,2,0,,No Min
 [No Code],Reversing Starter 3RM1207-1AA04,1,0,,No Min
@@ -2529,7 +2516,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Phoenix Contact ST 4/3031364,19,0,,No Min
 [No Code],Contactor 3RT2017-1AP01,1,0,,No Min
 [No Code],Thermal 3RV2011-0EA15/0.28-0.4A,1,0,,No Min
-60024088,Thermal 3RV2011-0CA15/0.18-0.25A,1,3,,No Min
+[No Code],Contactor 3RT2017-2BB41,9,0,,No Min
 [No Code],Power Supply Block PC-0224-050-0/24V/5A,1,0,,No Min
 60026578,Fuse 3NA3812,3,0,,No Min
 [No Code],Terminal Board 6SL3055-0AA00-2TA0,1,0,,No Min
@@ -2542,7 +2529,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Coaxial Cable RG316-R-SMA,1,0,,No Min
 [No Code],Switch PLANET GSD-604HP,1,0,,No Min
 60158489,Communication Module 6ES7151-3BA23-0AB0,6,0,,No Min
-[No Code],Memory Card 6ES7953-8LG20-0AA0,6,0,,No Min
+[No Code],Memory Card 6ES7 953-8LG20-0AA0,6,0,,No Min
 60035670,DI Module 6ES7138-4FA05-0AB0,9,0,,No Min
 60007179,Base Unit 6ES7193-4CF50-0AA0,14,0,,No Min
 60151644,DO Module 6ES7138-4FB03-0AB0,5,0,,No Min
@@ -2584,7 +2571,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Push Button ZB5 AS844,5,0,,No Min
 [No Code],Switch ZB5 AZ141,5,0,,No Min
 [No Code],Key Switch ZB5-AG010,1,0,,No Min
-60025371,Switch ZBE-102,1,0,,No Min
 [No Code],"Flexibe Cable KAB-SPIKA-PUR7X0,75/009",3,0,,No Min
 [No Code],Key Switch ZB5-AG614,1,0,,No Min
 [No Code],Push Button ZB5-AA2,1,0,,No Min
@@ -2694,7 +2680,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Push Button NP2-BA51,1,0,,No Min
 [No Code],Limit Switch JW2A-11H/L,4,0,,No Min
 [No Code],Encoder TRD-2T1024VH,1,0,,No Min
-60174034,HMI TPC1530Ni,1,0,,No Min
+60174034,HMI TPC1530Ni,2,0,,No Min
 [No Code],HMI TPC7022Ei,2,0,,No Min
 [No Code],Switch MOXA_EDS_108,2,0,,No Min
 60059513,Power Supply NDR-240-24,4,0,,No Min
@@ -2734,7 +2720,7 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Frequency Converter GA70B4038ABBA,1,0,,No Min
 [No Code],Frequency Converter GA70B4023ABBA,3,0,,No Min
 [No Code],Frequency Converter GA70B4018ABBA,2,0,,No Min
-60172152,Pressure Transmitter PT-124B-121-M14-152/460,1,0,,No Min
+60172152,Pressure Transmitter PT-124B-121-M14-152/460,2,0,,No Min
 [No Code],Cooling Fan FP-108EX-S1-B,12,0,,No Min
 [No Code],Motor Y280S-4-75KW,1,0,,No Min
 [No Code],Motor Y100L2-4-3KW,3,0,,No Min
@@ -2820,7 +2806,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Push Button NP2-BA51,1,0,,No Min
 [No Code],Limit Switch JW2A-11H/L,4,0,,No Min
 [No Code],Encoder TRD-2T1024VH,1,0,,No Min
-[No Code],HMI TPC1530Ni,1,0,,No Min
 [No Code],HMI TPC7022Ei,2,0,,No Min
 [No Code],Switch MOXA_EDS_108,2,0,,No Min
 [No Code],Signal Isolator PA-2200-D/RS485,1,0,,No Min
@@ -2852,7 +2837,6 @@ SERSA00313,Laser Scanner CU411-RS4,2,1,,No Min
 [No Code],Frequency Converter GA70B4038ABBA,1,0,,No Min
 [No Code],Frequency Converter GA70B4023ABBA,3,0,,No Min
 [No Code],Frequency Converter GA70B4018ABBA,2,0,,No Min
-[No Code],Pressure Transmitter PT-124B-121-M14-152/460,1,0,,No Min
 [No Code],Cooling Fan FP-108EX-S1-B,12,0,,No Min
 [No Code],Motor Y280S-4-75KW,1,0,,No Min
 [No Code],Motor Y100L2-4-3KW,3,0,,No Min

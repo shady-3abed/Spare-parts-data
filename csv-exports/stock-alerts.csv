@@ -20,8 +20,8 @@ Socket 5 pl./27626,,35001176,W&H,130,0,,,No Min,,5
 External Contact 3RH2911-2XA22-0MA0,60021825,35051031,W&H,128,0,,,No Min,,10
 Operator Station Power Link,60003040,35034481,W&H,127,0,2,,No Min,,5
 Fuse 3NA3 820/50A,60002775,4235054,W&H,117,0,,,No Min,,7
+RC Element 3RT2916-1CB00,60003186,35051259,W&H,109,0,5,,No Min,,6
 "Pin Contact 0,32-0,5qmm/142260",,4140400,W&H,100,0,,,No Min,,1
-RC Element 3RT2916-1CB00,,35051259,W&H,100,0,,,No Min,,5
 Socket Cover Cap,,4142303,W&H,100,0,,,No Min,,4
 Distribution Board Terminal,,35007385,W&H,99,0,,,No Min,,5
 "Thermal 3RV2011-1JA15 / 7,0 - 10,0 A",60058302,35043893,W&H,99,0,4,,No Min,,10
@@ -38,6 +38,7 @@ Modules 6ES7193-4CA50-0AA0,60007166,05008.01.2001,Compound,66,0,50,,No Min,,2
 Door Limit Switch SZ 4127.010,60003693,4071674,W&H,65,0,,,No Min,,5
 Isolation Amplifier MK 1-22UPEX0K07,60002742,4420469,W&H,64,0,1,,No Min,,1
 Fuse 3NA3 140/200A,60002785,4235016,W&H,63,0,,,No Min,,6
+Led Lamp 3SU1401-1BB60-3AA0,60058360,35081443,W&H,63,0,5,,No Min,,4
 Diode Terminal,,35027351,W&H,62,0,,,No Min,,5
 Terminal TU16-2-GY,,,,62,0,,,No Min,,2
 Terminal ZQV/2pl.,,35001398,W&H,62,0,,,No Min,,1
@@ -54,7 +55,6 @@ bush housing B24,,4140418,W&H,52,0,,,No Min,,4
 Fuse 3NA3 830/100A,60066340,4235053,W&H,51,0,,,No Min,,8
 Connection Module VW3M9106,,35084710,W&H,50,0,,,No Min,,1
 Drive Control Unit LXM32IETH,,35084708,W&H,50,0,,,No Min,,1
-Lamp Holder 3SU1401-1BB60-3AA0,,35081443,W&H,50,0,,,No Min,,3
 Power Supply Connector VW3M9002,,35079531,W&H,50,0,,,No Min,,1
 Resistor MK 2/ 1kOhm,,4410103,W&H,50,0,,,No Min,,2
 Frequency Converter F50/0.75KW/07F5C1B-3B0A,60002788,35040624,W&H,49,1,1,1,Below Min,,5
@@ -244,7 +244,6 @@ Sensor FLX,,35042433,W&H,16,0,,,No Min,,2
 Socket 99-5630-15-12/12 pl.,,4142268,W&H,16,0,,,No Min,,4
 Stecker,,913501451,Lemo,16,0,,,No Min,,3
 "Thermal 3RV2011-1CA15/1,8-2,5 A",60080964,35043890,W&H,16,0,6,,No Min,,7
-Auxiliary Contact 3RV2901-1E,,35072320,W&H,15,0,,,No Min,,1
 Brake Resistance KOCH 800 694,,35052634,W&H,15,0,,,No Min,,5
 BusBar,,35054319,W&H,15,0,,,No Min,,5
 Busbar,,35043867,W&H,15,0,,,No Min,,3
@@ -275,7 +274,6 @@ Socket 5Pin,,35076752,W&H,14,0,,,No Min,,2
 Contactor auxiliary 40DIL XTMCXFA40,,,,13,0,,,No Min,,1
 Illuminated PushButton 3SU1001-0AB60-0AA0,,882178390,Kampf,13,0,0,,No Min,,1
 "Isolator 0-10 V DC, MK 31-11EXO-LU",60081044,4472135,W&H,13,0,,,No Min,,5
-Led Lamp 3SU1401-1BB60-3AA0,60058360,882100896,Kampf,13,0,5,,No Min,,1
 Module PLC-OSP-24DC/24DC/2/ACT,,,,13,0,,,No Min,,1
 plug-type connection 0 TB 704.91,,35004801,W&H,13,0,,,No Min,,6
 Selector Switch XB5 AD53,,878007230,Kampf,13,0,0,,No Min,,1
@@ -428,7 +426,6 @@ Plug 3-pl/10A,,4142027,W&H,9,0,,,No Min,,3
 Plug-Type Connection/ 4Pin,,35025070,W&H,9,0,,,No Min,,1
 Plug-Type Connection/ 4Pin,,35025076,W&H,9,0,,,No Min,,1
 "Pressure Transducer P26 0-5,0 kPa,4-20mA",,35053061,W&H,9,0,,,No Min,,3
-RC Module 3RT2916-1CB00,60003186,,,9,0,5,,No Min,,1
 "RELAY 1SSR/24V/DC/2A ""21773""",,,,9,0,,,No Min,,3
 "Resistor 0,6 W, 56,2 kOhm",,4410243,W&H,9,0,,,No Min,,3
 RIA16-BA2A,60003641,,,9,0,1,,No Min,,1
@@ -1047,6 +1044,7 @@ Temperature Control Unit STL 1-6-50-TKN6/WH,60001811,35055753,W&H,3,0,,,No Min,,
 temperature resistant cable 5*4 mm²,,05004.02.0001,Compound,3,0,,,No Min,,1
 Temperature Sensor,60148374,35067215,W&H,3,0,,,No Min,,3
 Terminal 6ES7 392-1AJ00-0AA0,60047151,,,3,0,,,No Min,,1
+Thermal 3RV2011-0EA15/0.28-0.4A,60172320,35043885,W&H,3,0,0,,No Min,,3
 Thermal 3RV2011-1KA20/9-12.5A,60033336,,,3,0,,,No Min,,1
 ThermoCouple Fe-CuNi (Typ J) 150mm,60149796,35062651,W&H,3,0,,,No Min,,3
 Transformator 000800.09.26,,,,3,0,,,No Min,,1
@@ -1400,7 +1398,6 @@ Terminal TPT2.5-2-PE,,,,2,0,,,No Min,,2
 Terminal TU10-2-PE,,,,2,0,,,No Min,,2
 Terminal TU35-2-GY,,,,2,0,,,No Min,,2
 Thermal 3RV1011-1DA10/2.2A-3.2A,,,,2,0,,,No Min,,1
-Thermal 3RV2011-0EA15,,35043885,W&H,2,0,,,No Min,,2
 Thermal 3RV2011-0KA15/ 0.9A-1.25A,60045784,35049691,W&H,2,0,8,,No Min,,1
 Thermal 3RV2021-4AA10/11A-16A,60006725,,,2,0,20,,No Min,,2
 Thermal 3RV2021-4AA15/10-16A,60170250,878013495,Kampf,2,0,0,,No Min,,1
@@ -1859,7 +1856,6 @@ TERMINAL COVER 3VL9300-8CB30,60076615,,,1,0,0,,No Min,,1
 Terminal Phoenix Contact 3248035,,878009306,Kampf,1,0,0,,No Min,,1
 Thermal (2.8-4A) 3RV1011-1EA10,60024737,,,1,0,2,,No Min,,1
 Thermal 3RV1021-4BA10 14-20A,60023833,,,1,0,8,,No Min,,1
-Thermal 3RV2011-0EA15/0.28-0.4A,,878012549,Kampf,1,0,,,No Min,,1
 Thermal 3RV2011-0HA20/0.55-0.8A,60033333,,,1,0,,,No Min,,1
 Thermal 3RV2011-1BA20/1.4-2A,60006721,,,1,0,,,No Min,,1
 Thermal 3RV2011-1DA20,60132939,,,1,0,6,,No Min,,1
