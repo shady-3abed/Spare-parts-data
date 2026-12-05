@@ -82,7 +82,6 @@ jobs:
                   nm = str(it.get('name') or '').strip()
                   ns = str(it.get('newsap') or '').strip()
                   vd = str(it.get('vendor') or '').strip()
-                  sp = str(it.get('sap') or '').strip()
                   if ns: cat_keys.add(ns)
                   elif nm:
                       cat_keys.add(f'{nm}|{vd}')
@@ -124,3 +123,4 @@ jobs:
           if [ -f workbook/merges.json ]; then git add workbook/merges.json; fi
           git diff --cached --quiet || git commit -m "Update dashboard data from workbook"
           git push || (git pull --rebase origin main && git push)
+
