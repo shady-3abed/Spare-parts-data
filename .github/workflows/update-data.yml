@@ -6,6 +6,12 @@ name: Update dashboard data
     paths:
       - 'workbook/**'
   workflow_dispatch:
+    inputs:
+      check_only:
+        description: 'وضع تحقق فقط: فحص وبناء البيانات دون Commit'
+        required: false
+        default: false
+        type: boolean
 
 concurrency:
   group: spare-parts-data-main
@@ -52,7 +58,55 @@ jobs:
                   p_wb.write_text(txt, encoding='utf-8')
           PY
           
+      - name: Validate merges.json against catalog
+        run: |
+          python3 - << 'PY'
+          import json, pathlib, sys
+          m_path = pathlib.Path('merges.json')
+          d_path = pathlib.Path('website_data.json')
+          if not m_path.exists():
+              print('No merges.json found — skipping validation.')
+              sys.exit(0)
+          merges = json.loads(m_path.read_text(encoding='utf-8'))
+          if not isinstance(merges, list):
+              raise SystemExit('ERROR: merges.json must be a JSON array')
+          cat_codes = set()
+          if d_path.exists():
+              data = json.loads(d_path.read_text(encoding='utf-8'))
+              for it in data.get('catalog', []):
+                  for k in ('newsap', 'vendor', 'sap', 'name'):
+                      v = it.get(k)
+                      if v:
+                          cat_codes.add(str(v).strip())
+          errors = []
+          for idx, entry in enumerate(merges):
+              if not isinstance(entry, dict):
+                  errors.append(f'Entry #{idx}: not an object')
+                  continue
+              keep = str(entry.get('keep', '')).strip()
+              absorb = str(entry.get('absorb', '')).strip()
+              if not keep or not absorb:
+                  errors.append(f'Entry #{idx}: missing keep/absorb')
+              elif keep == absorb:
+                  errors.append(f'Entry #{idx}: keep == absorb ({keep})')
+              elif cat_codes and keep not in cat_codes and absorb not in cat_codes:
+                  print(f'::warning::merges.json entry #{idx} ({keep} <- {absorb}) not found in current catalog')
+          if errors:
+              for e in errors:
+                  print(f'::error::{e}')
+              raise SystemExit(1)
+          print(f'merges.json OK ({len(merges)} entries validated).')
+          PY
+
+      - name: Check-only diff report
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.check_only == true }}
+        run: |
+          echo "Check-only mode enabled — skipping commit/push."
+          git status --short
+          git diff --stat website_data.json merges.json || true
+
       - name: Commit updated data
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.check_only != true }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
