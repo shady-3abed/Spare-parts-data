@@ -26,6 +26,8 @@ jobs:
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -58,6 +60,9 @@ jobs:
                   p_wb.write_text(txt, encoding='utf-8')
           PY
           
+      - name: CI Health, Drift & Code Coverage Report
+        run: python scripts/ci_health_report.py
+
       - name: Validate merges.json against catalog
         run: |
           python3 - << 'PY'

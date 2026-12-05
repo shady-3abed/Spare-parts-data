@@ -146,6 +146,32 @@ jobs:
           echo "applied=$APPLIED" >> "$GITHUB_OUTPUT"
           echo "Applied stock changes for $APPLIED item(s)."
 
+      - name: Bake integrity seal (SHA256 + reject codeless rows)
+        run: |
+          python3 - << 'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          wb = Path("${{ steps.find.outputs.workbook }}")
+          baked = Path(os.environ["RUNNER_TEMP"]) / "baked.xlsm"
+          report = json.loads((Path(os.environ["RUNNER_TEMP"]) / "baked.report.json").read_text(encoding="utf-8"))
+          sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else "—"
+          applied = report.get("applied", [])
+          codeless = [a for a in applied if not any(str(a.get(k) or "").strip() for k in ("newsap", "code", "vendor", "item_id", "id"))]
+          summary = (
+              f"## 🔒 ختم سلامة الخبز (Bake Integrity Seal)\n"
+              f"- **قبل الخبز SHA256:** `{sha(wb)[:16]}`\n"
+              f"- **بعد الخبز SHA256:** `{sha(baked)[:16]}`\n"
+              f"- **عدد الخلايا/الأصناف المعدّلة:** {len(applied)}\n"
+              f"- **صفوف بلا كود معدّلة:** {len(codeless)}\n"
+          )
+          print(summary)
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as sf:
+                  sf.write(summary)
+          if codeless:
+              raise SystemExit(f"ERROR: Refusing bake — {len(codeless)} codeless row(s) were modified!")
+          PY
+
       - name: Commit the baked workbook
         if: ${{ steps.bake.outputs.applied != '0' && (github.event_name != 'workflow_dispatch' || inputs['dry-run'] != true) }}
         run: |

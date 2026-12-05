@@ -1,0 +1,48 @@
+# Nightly Smoke Test: builds website_data.json + checks drift/coverage + dry-run roundtrip.
+# Never commits or pushes anything.
+name: Nightly smoke test
+
+'on':
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install openpyxl==3.1.5 pandas==2.2.3
+
+      - name: Build data (dry-run verification)
+        run: |
+          python scripts/build_data.py
+          python scripts/ci_health_report.py
+
+      - name: Dry-run roundtrip check (if secrets configured)
+        env:
+          SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+          SUPABASE_OWNER_EMAIL: ${{ secrets.SUPABASE_OWNER_EMAIL }}
+          SUPABASE_OWNER_PASSWORD: ${{ secrets.SUPABASE_OWNER_PASSWORD }}
+        run: |
+          if [ -z "$SUPABASE_OWNER_EMAIL" ] || [ -z "$SUPABASE_OWNER_PASSWORD" ] || [ -z "$SUPABASE_ANON_KEY" ]; then
+            echo "Supabase secrets not configured — skipping roundtrip dry-run."
+            exit 0
+          fi
+          WB=$(python -c "from pathlib import Path; d=Path('workbook'); exact=d/'All_Machines_Spareparts_Final.xlsm'; print(exact if exact.exists() else (sorted(d.glob('*.xlsm'))+sorted(d.glob('*.xlsx')))[0])")
+          python scripts/roundtrip.py --supabase --workbook "$WB" --out "$RUNNER_TEMP/smoke-baked.xlsm" --report "$RUNNER_TEMP/smoke.report.json"
+          python -c "import json, os; r=json.load(open(os.environ['RUNNER_TEMP']+'/smoke.report.json')); print('Smoke roundtrip applied:', len(r.get('applied',[])), 'unmatched:', len(r.get('unmatched',[])), 'ambiguous:', len(r.get('ambiguous',[])))"
