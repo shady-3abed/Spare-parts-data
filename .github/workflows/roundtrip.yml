@@ -156,13 +156,14 @@ jobs:
           report = json.loads((Path(os.environ["RUNNER_TEMP"]) / "baked.report.json").read_text(encoding="utf-8"))
           sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else "—"
           applied = report.get("applied", [])
-          codeless = [a for a in applied if not str(a.get("newsap") or "").strip() and not any(tok in str(a.get("how") or "").lower() for tok in ("code", "sap", "vendor", "fam"))]
+          codeless = [a for a in applied if not str(a.get("newsap") or "").strip() and str(a.get("how") or "").lower() != "code"]
+          folded_codeless = [a for a in applied if "codeless" in str(a.get("note") or "").lower()]
           summary = (
               f"## 🔒 ختم سلامة الخبز (Bake Integrity Seal)\n"
               f"- **قبل الخبز SHA256:** `{sha(wb)[:16]}`\n"
               f"- **بعد الخبز SHA256:** `{sha(baked)[:16]}`\n"
               f"- **عدد الخلايا/الأصناف المعدّلة:** {len(applied)}\n"
-              f"- **صفوف بلا كود معدّلة:** {len(codeless)}\n"
+              f"- **إدخالات بلا كود معدّلة:** {len(codeless)} (مطوية بمطابقة كود: {len(folded_codeless)})\n"
           )
           print(summary)
           if os.environ.get("GITHUB_STEP_SUMMARY"):

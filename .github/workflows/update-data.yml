@@ -75,14 +75,19 @@ jobs:
           merges = json.loads(m_path.read_text(encoding='utf-8'))
           if not isinstance(merges, list):
               raise SystemExit('ERROR: merges.json must be a JSON array')
-          cat_codes = set()
+          cat_keys = set()
           if d_path.exists():
               data = json.loads(d_path.read_text(encoding='utf-8'))
               for it in data.get('catalog', []):
-                  for k in ('newsap', 'vendor', 'sap', 'name'):
-                      v = it.get(k)
-                      if v:
-                          cat_codes.add(str(v).strip())
+                  nm = str(it.get('name') or '').strip()
+                  ns = str(it.get('newsap') or '').strip()
+                  vd = str(it.get('vendor') or '').strip()
+                  sp = str(it.get('sap') or '').strip()
+                  if ns: cat_keys.add(ns)
+                  if nm:
+                      cat_keys.add(f'{nm}|{vd}')
+                      cat_keys.add(f'{nm}|{sp}')
+                      cat_keys.add(f'{nm}|')
           errors = []
           for idx, entry in enumerate(merges):
               if not isinstance(entry, dict):
@@ -94,8 +99,9 @@ jobs:
                   errors.append(f'Entry #{idx}: missing keep/absorb')
               elif keep == absorb:
                   errors.append(f'Entry #{idx}: keep == absorb ({keep})')
-              elif cat_codes and keep not in cat_codes and absorb not in cat_codes:
-                  print(f'::warning::merges.json entry #{idx} ({keep} <- {absorb}) not found in current catalog')
+              elif cat_keys and (keep not in cat_keys or absorb not in cat_keys):
+                  missing_k = [x for x in (keep, absorb) if x not in cat_keys]
+                  print(f'::warning::merges.json entry #{idx}: key(s) not in current catalog: {missing_k}')
           if errors:
               for e in errors:
                   print(f'::error::{e}')

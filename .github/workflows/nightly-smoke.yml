@@ -43,6 +43,6 @@ jobs:
             echo "Supabase secrets not configured — skipping roundtrip dry-run."
             exit 0
           fi
-          WB=$(python -c "from pathlib import Path; d=Path('workbook'); exact=d/'All_Machines_Spareparts_Final.xlsm'; print(exact if exact.exists() else (sorted(d.glob('*.xlsm'))+sorted(d.glob('*.xlsx')))[0])")
+          WB=$(python -c "from pathlib import Path; d=Path('workbook'); exact=d/'All_Machines_Spareparts_Final.xlsm'; cands=sorted(d.glob('*.xlsm'))+sorted(d.glob('*.xlsx')); print(exact if exact.exists() else (cands[0] if len(cands)==1 else (_ for _ in ()).throw(SystemExit(f'expected 1 workbook, found {len(cands)}'))))")
           python scripts/roundtrip.py --supabase --workbook "$WB" --out "$RUNNER_TEMP/smoke-baked.xlsm" --report "$RUNNER_TEMP/smoke.report.json"
           python -c "import json, os; r=json.load(open(os.environ['RUNNER_TEMP']+'/smoke.report.json')); print('Smoke roundtrip applied:', len(r.get('applied',[])), 'unmatched:', len(r.get('unmatched',[])), 'ambiguous:', len(r.get('ambiguous',[])))"
