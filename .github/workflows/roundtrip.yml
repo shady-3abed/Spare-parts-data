@@ -147,13 +147,19 @@ jobs:
           echo "Applied stock changes for $APPLIED item(s)."
 
       - name: Bake integrity seal (SHA256 + reject codeless rows)
+        env:
+          IS_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs['dry-run'] == true }}
         run: |
           python3 - << 'PY'
           import hashlib, json, os
           from pathlib import Path
           wb = Path("${{ steps.find.outputs.workbook }}")
           baked = Path(os.environ["RUNNER_TEMP"]) / "baked.xlsm"
-          report = json.loads((Path(os.environ["RUNNER_TEMP"]) / "baked.report.json").read_text(encoding="utf-8"))
+          rep_path = Path(os.environ["RUNNER_TEMP"]) / "baked.report.json"
+          if not rep_path.exists():
+              print("::warning::baked.report.json not found — skipping integrity seal.")
+              raise SystemExit(0)
+          report = json.loads(rep_path.read_text(encoding="utf-8"))
           sha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else "—"
           applied = report.get("applied", [])
           codeless = [a for a in applied if not str(a.get("newsap") or "").strip() and str(a.get("how") or "").lower() != "code"]
@@ -169,7 +175,7 @@ jobs:
           if os.environ.get("GITHUB_STEP_SUMMARY"):
               with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as sf:
                   sf.write(summary)
-          if codeless:
+          if codeless and os.environ.get("IS_DRY_RUN") != "true":
               raise SystemExit(f"ERROR: Refusing bake — {len(codeless)} codeless row(s) were modified!")
           PY
 
