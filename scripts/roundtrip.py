@@ -726,6 +726,14 @@ def main():
 
     # apply XML patches
     ET.register_namespace('', NS)
+    ET.register_namespace('r', 'http://schemas.openxmlformats.org/officeDocument/2006/relationships')
+    ET.register_namespace('mc', 'http://schemas.openxmlformats.org/markup-compatibility/2006')
+    ET.register_namespace('x14ac', 'http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac')
+    def _dump_sheet(el):
+        raw = ET.tostring(el, encoding='UTF-8', xml_declaration=True).decode('utf-8')
+        if 'mc:Ignorable="x14ac"' in raw and 'xmlns:x14ac=' not in raw:
+            raw = raw.replace('mc:Ignorable="x14ac"', 'mc:Ignorable="x14ac" xmlns:x14ac="http://schemas.microsoft.com/office/spreadsheetml/2009/9/ac"', 1)
+        return raw.encode('utf-8')
     edited = {}
     in_hashes = {}
     for info in zin.infolist():
@@ -735,13 +743,13 @@ def main():
         for row_no, col_letter, value in cells:
             set_cell_value(root, row_no, col_letter, value,
                            sheet_col_style(root, col_letter))
-        edited[path] = ET.tostring(root, encoding='UTF-8', xml_declaration=True)
+        edited[path] = _dump_sheet(root)
     if sa_plan and sa_path:
         root = edited.get(sa_path)
         root = ET.fromstring(root) if root is not None else ET.fromstring(zin.read(sa_path))
         for row_no, value in sa_plan:
             set_cell_value(root, row_no, 'D', value, sheet_col_style(root, 'D'))
-        edited[sa_path] = ET.tostring(root, encoding='UTF-8', xml_declaration=True)
+        edited[sa_path] = _dump_sheet(root)
 
     # write output zip: every entry byte-identical except edited sheets
     with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as zout:
