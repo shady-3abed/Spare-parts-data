@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T12:04:15.630591+00:00",
+  "updated": "2026-12-05T12:47:14.680634+00:00",
   "items": {
     "3 SB 3420 - 0B|35005573": {
       "siteId": "e586fd80-c867-5247-bb84-047bcaaef0c4",
@@ -480,7 +480,7 @@
     },
     "60003186": {
       "siteId": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
-      "name": "RC Module 3RT2916-1CB00"
+      "name": "RC Element 3RT2916-1CB00"
     },
     "60003187": {
       "siteId": "d51e2edc-d0e0-51b3-b371-1f20f9a08ef6",
@@ -5378,6 +5378,10 @@
       "siteId": "f6209735-5911-521a-895b-061bc761cb9f",
       "name": "SealBar Heater/400V/4800W"
     },
+    "60172320": {
+      "siteId": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
+      "name": "Thermal 3RV2011-0EA15/0.28-0.4A"
+    },
     "60172321": {
       "siteId": "ca73cc50-b0ee-553b-86ee-ba2010e0ebc2",
       "name": "Safety Relay BG 5924.04"
@@ -5605,10 +5609,6 @@
     "Auer Yellow Signal Light PC7DF|35092833": {
       "siteId": "7a2b5cee-aa32-5438-a404-a57064b66fd3",
       "name": "Auer Yellow Signal Light PC7DF"
-    },
-    "Auxiliary Contact 3RV2901-1E|35072320": {
-      "siteId": "31517443-c608-5106-879a-6363f3715907",
-      "name": "Auxiliary Contact 3RV2901-1E"
     },
     "Auxiliary Contact LANN11N|": {
       "siteId": "cb4ee86d-e627-48e6-a53b-356edc37a72a",
@@ -7806,10 +7806,6 @@
       "siteId": "a3c0eef1-02f6-59dd-b275-926313228d33",
       "name": "Lamp Holder 3SU1401-1BB50-3AA0"
     },
-    "Lamp Holder 3SU1401-1BB60-3AA0|35081443": {
-      "siteId": "7566df1b-1135-5e7b-b3e0-a914568a56cb",
-      "name": "Lamp Holder 3SU1401-1BB60-3AA0"
-    },
     "Laser Scanner CU411-RS4|SERSA00313": {
       "siteId": "8f3656ae-0c1d-5993-a4c8-e8fa92dc59ae",
       "name": "Laser Scanner CU411-RS4"
@@ -9150,10 +9146,6 @@
       "siteId": "59ee4523-962d-53ce-ac83-15d3ac91d398",
       "name": "PushButton 3SU1000-0AB50-0AA0"
     },
-    "RC Element 3RT2916-1CB00|35051259": {
-      "siteId": "8432f6d2-8388-58ae-a609-c75dfe71ea37",
-      "name": "RC Element 3RT2916-1CB00"
-    },
     "RC Element 3RT2926-1CB00|35051260": {
       "siteId": "36e90c15-570b-500c-b886-c2cdb1cd50be",
       "name": "RC Element 3RT2926-1CB00"
@@ -10081,14 +10073,6 @@
     "Thermal 3RV1011-1DA10/2.2A-3.2A|": {
       "siteId": "170212ae-e8b4-47a0-9490-c7cd36d851ef",
       "name": "Thermal 3RV1011-1DA10/2.2A-3.2A"
-    },
-    "Thermal 3RV2011-0EA15/0.28-0.4A|878012549": {
-      "siteId": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
-      "name": "Thermal 3RV2011-0EA15/0.28-0.4A"
-    },
-    "Thermal 3RV2011-0EA15|35043885": {
-      "siteId": "9f106f70-c974-5708-98ed-a25c8fda3dc0",
-      "name": "Thermal 3RV2011-0EA15"
     },
     "Thermal 3RV2011-1GA20/4.5-6.3A|": {
       "siteId": "a8114516-f524-4269-b529-47a6ab60f514",

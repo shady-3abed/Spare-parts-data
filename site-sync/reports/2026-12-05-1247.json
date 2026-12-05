@@ -1,0 +1,63 @@
+{
+  "run_id": "2026-12-05-1247",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-05T12:47:14.678042+00:00",
+  "data_generated": "2026-12-05",
+  "owner_version_before": 431,
+  "owner_generation_before": 42,
+  "owner_version_after": 433,
+  "owner_generation_after": 43,
+  "matched": 2720,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 2,
+  "import_changes_by_field": {
+    "name": 1,
+    "newSap": 1
+  },
+  "import_chunk_count": 1,
+  "skipped": [],
+  "folded": [
+    {
+      "keep": "Memory Card 6ES7 953-8LG20-0AA0|",
+      "absorb": "Memory Card 6ES7 953-8LG20-0AA0|878004738",
+      "site_id": "7e4e0960-a8f6-4371-8316-097c750c0480"
+    }
+  ],
+  "stale_mappings": [],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [],
+  "clean": true,
+  "published": true,
+  "errors": [],
+  "packet": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
+            "field": "newSap",
+            "before": [],
+            "after": [
+              "60172320"
+            ]
+          },
+          {
+            "itemId": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+            "field": "name",
+            "before": "RC Module 3RT2916-1CB00",
+            "after": "RC Element 3RT2916-1CB00"
+          }
+        ]
+      }
+    },
+    {
+      "action": "publish",
+      "payload": {
+        "expectedGeneration": 42
+      }
+    }
+  ]
+}
