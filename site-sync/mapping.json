@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T19:51:02.727903+00:00",
+  "updated": "2026-12-05T11:00:36.867282+00:00",
   "items": {
     "3 SB 3420 - 0B|35005573": {
       "siteId": "e586fd80-c867-5247-bb84-047bcaaef0c4",
@@ -209,10 +209,6 @@
     "60002681": {
       "siteId": "7882ce4b-e803-5771-9d23-714e890a8065",
       "name": "Mischmodul AC130.60-1"
-    },
-    "60002684": {
-      "siteId": "b9fdc523-593f-5940-a917-8393085d98eb",
-      "name": "HUB Switch 8x 10/100TX/AC808"
     },
     "60002687": {
       "siteId": "d657d214-8c40-536a-a42a-f5c901690704",
@@ -1338,10 +1334,6 @@
       "siteId": "4bbdef33-c03a-5b77-8037-0d80c4ad63f0",
       "name": "Module 6ES7131-4BD01-0AA0+6ES7193"
     },
-    "60024088": {
-      "siteId": "91363069-1cc8-5b93-8695-d3734b3161cd",
-      "name": "Thermal 3RV2011-0CA15/0.18-0.25A"
-    },
     "60024114": {
       "siteId": "280b67db-f041-5f6d-add5-fa673ec31f85",
       "name": "Relay RT424024"
@@ -1401,10 +1393,6 @@
     "60025370": {
       "siteId": "bf7f62a6-8440-52ef-8796-c9eba790f1af",
       "name": "NO Contact ZBE-101"
-    },
-    "60025371": {
-      "siteId": "794ea8a7-627d-51a2-a6b5-1b4ea82768d9",
-      "name": "Switch ZBE-102"
     },
     "60025762": {
       "siteId": "858dbcc2-f983-5c71-a60a-5076fc1dd092",
@@ -6002,10 +5990,6 @@
       "siteId": "f3d62113-77a8-47e2-a8fa-6a84c15b4628",
       "name": "C.B 5SY6206-8/6A"
     },
-    "C.B 5SY6306-7|": {
-      "siteId": "ee2ff651-d190-479d-95b7-3c42c851159e",
-      "name": "C.B 5SY6306-7"
-    },
     "C.B A9D32606/6A|882144326": {
       "siteId": "40fe5dd8-7a30-5d62-a484-bf3576a7d9f4",
       "name": "C.B A9D32606/6A"
@@ -7553,10 +7537,6 @@
     "HOUSING NR. 09 20 010 0301 HAN15D+10 A \"06286\"|35019824": {
       "siteId": "f254c9c4-2a02-5a1c-9b87-6665313f7694",
       "name": "HOUSING NR. 09 20 010 0301 HAN15D+10 A \"06286\""
-    },
-    "HUB Switch 8x 10/100TX/AC808|913622355": {
-      "siteId": "e0b08b64-f0b0-5099-a3c6-bece098e727c",
-      "name": "HUB Switch 8x 10/100TX/AC808"
     },
     "Hand Jog DSK-3SP2|878007470": {
       "siteId": "1fe3a19b-f98f-5ce9-9f0d-a2b1a66c12c3",
