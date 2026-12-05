@@ -84,10 +84,8 @@ jobs:
                   vd = str(it.get('vendor') or '').strip()
                   sp = str(it.get('sap') or '').strip()
                   if ns: cat_keys.add(ns)
-                  if nm:
+                  elif nm:
                       cat_keys.add(f'{nm}|{vd}')
-                      cat_keys.add(f'{nm}|{sp}')
-                      cat_keys.add(f'{nm}|')
           errors = []
           for idx, entry in enumerate(merges):
               if not isinstance(entry, dict):
