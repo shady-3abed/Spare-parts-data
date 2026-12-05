@@ -701,7 +701,6 @@ Flexible Cable LAPP 25X1.5mm² HARTING 24pol. 10m,,878002934,Kampf,5,0,0,,No Min
 Fuse Base 3NW7023,60044667,,,5,0,,,No Min,,1
 Fuse Base Rittal SV9344.210/400A,,35033510,W&H,5,0,,,No Min,,5
 Fuse Base SIBA 51.063.04.3,,,,5,0,,,No Min,,1
-HUB Switch 8x 10/100TX/AC808,60002684,913501832,Lemo,5,0,,,No Min,,3
 Illumination,,35064611,W&H,5,0,,,No Min,,1
 Key Switch,,35081392,W&H,5,0,,,No Min,,3
 Line Reactor KEB15Z1B04-1000,,35062719,W&H,5,0,,,No Min,,2
@@ -1474,7 +1473,6 @@ C.B 5SL6306-7/6A,60015929,,,1,0,7,,No Min,,1
 C.B 5SY4106-7,,05002.02.0458,Compound,1,0,,,No Min,,1
 C.B 5SY4210-8/10A,60034058,,,1,0,0,,No Min,,1
 C.B 5SY6204-7/4A,60029452,,,1,0,12,,No Min,,1
-C.B 5SY6306-7,,,,1,0,,,No Min,,1
 C.B A9D32606/6A,,882144326,Kampf,1,0,0,,No Min,,1
 "C.B A9D32610/1p+N, 10A, 30mA Typ A",,882144325,Kampf,1,0,0,,No Min,,1
 C.B NZM4 500-1000A,,35017653,W&H,1,0,,,No Min,,1
@@ -1617,7 +1615,6 @@ Heater GC-heat/41KW/380V,60085180,5042942,Compound,1,0,,,No Min,,1
 HEIDENHAIN RCN 8580 Rotary Encoder,,35056111,W&H,1,0,,,No Min,,1
 HMI 6AV2 124-0GC01-0AX0,60003240,,,1,0,3,,No Min,,1
 HMI 6AV6647-0AF11-3AX0,60174036,,,1,0,,,No Min,,1
-HUB Switch 8x 10/100TX/AC808,,913622355,Lemo,1,0,,,No Min,,2
 Illuminated Unit XVB-C6B8,,878008960,Kampf,1,0,0,,No Min,,1
 Indicator Light 3SB32 44-6AA40-0CC0,,05001.02.2013,Compound,1,0,,,No Min,,1
 Indicator Light 3SU1001-6AA20-0AA0,,882100916,Kampf,1,0,0,,No Min,,1
@@ -1851,7 +1848,6 @@ Stepping motor Nanotec type AS8918M9504-KGAL/2.18V/9.5A,,5033537,Compound,1,0,,,
 Switch 6GK5008-0BA00-1AB2,60058106,,,1,0,3,,No Min,,1
 Switch HELMHOLZ 700-850-8PS01,,882115414,Kampf,1,0,0,,No Min,,1
 switch IXROUTER,,,,1,0,,,No Min,,1
-Switch ZBE-102,60025371,878008979,Kampf,1,0,62,,No Min,,1
 Synchronous Torque Motor,60153646,35083053,W&H,1,0,,,No Min,,1
 System Unit APC2100,,90702839,Compound,1,0,,,No Min,,1
 "temperature resistant cable 5*2,5 mm²",,05004.06.0004,Compound,1,0,,,No Min,,1

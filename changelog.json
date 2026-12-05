@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-05",
+    "items": 2727,
+    "alerts": 1997,
+    "added": [],
+    "critical": [],
+    "resolved": [],
+    "stock_changes": [],
+    "removed": [
+      {
+        "name": "C.B 5SY6306-7",
+        "newsap": null
+      },
+      {
+        "name": "HUB Switch 8x 10/100TX/AC808",
+        "newsap": "60002684"
+      },
+      {
+        "name": "HUB Switch 8x 10/100TX/AC808",
+        "newsap": null
+      },
+      {
+        "name": "Switch ZBE-102",
+        "newsap": "60025371"
+      },
+      {
+        "name": "Thermal 3RV2011-0CA15/0.18-0.25A",
+        "newsap": "60024088"
+      }
+    ],
+    "note": ""
+  },
+  {
     "date": "2026-12-04",
     "items": 2732,
     "alerts": 2001,
