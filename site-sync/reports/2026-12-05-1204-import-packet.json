@@ -1,0 +1,234 @@
+{
+  "run_id": "2026-12-05-1204",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-05T12:04:15.627048+00:00",
+  "commands": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "005ada82-9617-572f-b0de-06dba10cfc2c",
+            "field": "codeFamilies",
+            "before": {
+              "other:Lemo Code": [
+                "913501750"
+              ]
+            },
+            "after": {
+              "other:Lemo Code": [
+                "913501750",
+                "878008979"
+              ]
+            }
+          },
+          {
+            "itemId": "005ada82-9617-572f-b0de-06dba10cfc2c",
+            "field": "machines",
+            "before": [
+              {
+                "id": "KC01",
+                "pcs": 4
+              }
+            ],
+            "after": [
+              {
+                "id": "KC01",
+                "pcs": 4
+              },
+              {
+                "id": "Kampf S03",
+                "pcs": 1
+              }
+            ]
+          },
+          {
+            "itemId": "8a53d4e7-1e0b-5c72-ae92-0e1e0ee9a026",
+            "field": "codeFamilies",
+            "before": {
+              "wh": [
+                "35057631"
+              ],
+              "sap": [
+                "6280802"
+              ]
+            },
+            "after": {
+              "wh": [
+                "35057631",
+                "913501832",
+                "913622355"
+              ],
+              "sap": [
+                "6280802"
+              ]
+            }
+          },
+          {
+            "itemId": "8a53d4e7-1e0b-5c72-ae92-0e1e0ee9a026",
+            "field": "machines",
+            "before": [
+              {
+                "id": "PE01",
+                "pcs": 4
+              },
+              {
+                "id": "PE02",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 4
+              },
+              {
+                "id": "Vista1",
+                "pcs": 7
+              },
+              {
+                "id": "Mira1",
+                "pcs": 6
+              },
+              {
+                "id": "Mira2",
+                "pcs": 6
+              },
+              {
+                "id": "Novo",
+                "pcs": 5
+              }
+            ],
+            "after": [
+              {
+                "id": "PE01",
+                "pcs": 4
+              },
+              {
+                "id": "PE02",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 4
+              },
+              {
+                "id": "Vista1",
+                "pcs": 7
+              },
+              {
+                "id": "Mira1",
+                "pcs": 6
+              },
+              {
+                "id": "Mira2",
+                "pcs": 6
+              },
+              {
+                "id": "Novo",
+                "pcs": 5
+              },
+              {
+                "id": "KC01",
+                "pcs": 1
+              },
+              {
+                "id": "KC02",
+                "pcs": 2
+              },
+              {
+                "id": "KH01",
+                "pcs": 1
+              },
+              {
+                "id": "Vista2",
+                "pcs": 3
+              }
+            ]
+          },
+          {
+            "itemId": "9ad0c3c1-07e3-5edd-b093-5087dfb78830",
+            "field": "codeFamilies",
+            "before": {
+              "wh": [
+                "35043884"
+              ]
+            },
+            "after": {
+              "wh": [
+                "35043884",
+                "878012487"
+              ]
+            }
+          },
+          {
+            "itemId": "9ad0c3c1-07e3-5edd-b093-5087dfb78830",
+            "field": "machines",
+            "before": [
+              {
+                "id": "PE01",
+                "pcs": 6
+              },
+              {
+                "id": "PE02",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 6
+              }
+            ],
+            "after": [
+              {
+                "id": "PE01",
+                "pcs": 6
+              },
+              {
+                "id": "PE02",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 6
+              },
+              {
+                "id": "Kampf S03",
+                "pcs": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

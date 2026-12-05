@@ -1,0 +1,356 @@
+{
+  "run_id": "2026-12-05-1204",
+  "mode": "apply",
+  "generated_at_utc": "2026-12-05T12:04:15.627048+00:00",
+  "data_generated": "2026-12-05",
+  "owner_version_before": 430,
+  "owner_generation_before": 42,
+  "owner_version_after": 431,
+  "owner_generation_after": 42,
+  "matched": 2720,
+  "new": 0,
+  "adds": [],
+  "import_change_count": 6,
+  "import_changes_by_field": {
+    "codeFamilies": 3,
+    "machines": 3
+  },
+  "import_chunk_count": 1,
+  "skipped": [
+    {
+      "key": "Auxiliary Contact 3RV2901-1E|35072320",
+      "name": "Auxiliary Contact 3RV2901-1E",
+      "reason": "collision-different-part"
+    },
+    {
+      "key": "Lamp Holder 3SU1401-1BB60-3AA0|35081443",
+      "name": "Lamp Holder 3SU1401-1BB60-3AA0",
+      "reason": "collision-different-part"
+    },
+    {
+      "key": "RC Element 3RT2916-1CB00|35051259",
+      "name": "RC Element 3RT2916-1CB00",
+      "reason": "collision-different-part"
+    },
+    {
+      "key": "Thermal 3RV2011-0EA15|35043885",
+      "name": "Thermal 3RV2011-0EA15",
+      "reason": "collision-different-part"
+    }
+  ],
+  "folded": [
+    {
+      "keep": "Memory Card 6ES7 953-8LG20-0AA0|",
+      "absorb": "Memory Card 6ES7 953-8LG20-0AA0|878004738",
+      "site_id": "7e4e0960-a8f6-4371-8316-097c750c0480"
+    }
+  ],
+  "stale_mappings": [
+    "Auxiliary Contact 3RV2901-1E|35072320",
+    "Lamp Holder 3SU1401-1BB60-3AA0|35081443",
+    "RC Element 3RT2916-1CB00|35051259",
+    "Thermal 3RV2011-0EA15|35043885"
+  ],
+  "field_problems": {},
+  "site_only_items": [],
+  "site_only_links": [
+    {
+      "site_id": "42478a41-d3a9-5c14-b5e7-a10784190ae1",
+      "name": "Auxiliary overload 3RV2901-1E",
+      "machine": "Novo",
+      "pcs": 15
+    },
+    {
+      "site_id": "a3af1079-961e-56e6-b8ab-c5960b63b392",
+      "name": "Led Lamp 3SU1401-1BB60-3AA0",
+      "machine": "PE02",
+      "pcs": 22
+    },
+    {
+      "site_id": "a3af1079-961e-56e6-b8ab-c5960b63b392",
+      "name": "Led Lamp 3SU1401-1BB60-3AA0",
+      "machine": "Mdo3",
+      "pcs": 23
+    },
+    {
+      "site_id": "a3af1079-961e-56e6-b8ab-c5960b63b392",
+      "name": "Led Lamp 3SU1401-1BB60-3AA0",
+      "machine": "Novo",
+      "pcs": 5
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Vista1",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Vista2",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Mira1",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Mira2",
+      "pcs": 20
+    },
+    {
+      "site_id": "b551fddc-4bed-545a-a78e-c197bf7d06f6",
+      "name": "RC Module 3RT2916-1CB00",
+      "machine": "Novo",
+      "pcs": 20
+    },
+    {
+      "site_id": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
+      "name": "Thermal 3RV2011-0EA15/0.28-0.4A",
+      "machine": "Mira1",
+      "pcs": 1
+    },
+    {
+      "site_id": "42b4fd89-caa6-52d6-8c16-8d62be6b6f89",
+      "name": "Thermal 3RV2011-0EA15/0.28-0.4A",
+      "machine": "Mira2",
+      "pcs": 1
+    }
+  ],
+  "clean": false,
+  "published": false,
+  "errors": [],
+  "packet": [
+    {
+      "action": "import",
+      "payload": {
+        "changes": [
+          {
+            "itemId": "005ada82-9617-572f-b0de-06dba10cfc2c",
+            "field": "codeFamilies",
+            "before": {
+              "other:Lemo Code": [
+                "913501750"
+              ]
+            },
+            "after": {
+              "other:Lemo Code": [
+                "913501750",
+                "878008979"
+              ]
+            }
+          },
+          {
+            "itemId": "005ada82-9617-572f-b0de-06dba10cfc2c",
+            "field": "machines",
+            "before": [
+              {
+                "id": "KC01",
+                "pcs": 4
+              }
+            ],
+            "after": [
+              {
+                "id": "KC01",
+                "pcs": 4
+              },
+              {
+                "id": "Kampf S03",
+                "pcs": 1
+              }
+            ]
+          },
+          {
+            "itemId": "8a53d4e7-1e0b-5c72-ae92-0e1e0ee9a026",
+            "field": "codeFamilies",
+            "before": {
+              "wh": [
+                "35057631"
+              ],
+              "sap": [
+                "6280802"
+              ]
+            },
+            "after": {
+              "wh": [
+                "35057631",
+                "913501832",
+                "913622355"
+              ],
+              "sap": [
+                "6280802"
+              ]
+            }
+          },
+          {
+            "itemId": "8a53d4e7-1e0b-5c72-ae92-0e1e0ee9a026",
+            "field": "machines",
+            "before": [
+              {
+                "id": "PE01",
+                "pcs": 4
+              },
+              {
+                "id": "PE02",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 4
+              },
+              {
+                "id": "Vista1",
+                "pcs": 7
+              },
+              {
+                "id": "Mira1",
+                "pcs": 6
+              },
+              {
+                "id": "Mira2",
+                "pcs": 6
+              },
+              {
+                "id": "Novo",
+                "pcs": 5
+              }
+            ],
+            "after": [
+              {
+                "id": "PE01",
+                "pcs": 4
+              },
+              {
+                "id": "PE02",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 4
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 4
+              },
+              {
+                "id": "Vista1",
+                "pcs": 7
+              },
+              {
+                "id": "Mira1",
+                "pcs": 6
+              },
+              {
+                "id": "Mira2",
+                "pcs": 6
+              },
+              {
+                "id": "Novo",
+                "pcs": 5
+              },
+              {
+                "id": "KC01",
+                "pcs": 1
+              },
+              {
+                "id": "KC02",
+                "pcs": 2
+              },
+              {
+                "id": "KH01",
+                "pcs": 1
+              },
+              {
+                "id": "Vista2",
+                "pcs": 3
+              }
+            ]
+          },
+          {
+            "itemId": "9ad0c3c1-07e3-5edd-b093-5087dfb78830",
+            "field": "codeFamilies",
+            "before": {
+              "wh": [
+                "35043884"
+              ]
+            },
+            "after": {
+              "wh": [
+                "35043884",
+                "878012487"
+              ]
+            }
+          },
+          {
+            "itemId": "9ad0c3c1-07e3-5edd-b093-5087dfb78830",
+            "field": "machines",
+            "before": [
+              {
+                "id": "PE01",
+                "pcs": 6
+              },
+              {
+                "id": "PE02",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 6
+              }
+            ],
+            "after": [
+              {
+                "id": "PE01",
+                "pcs": 6
+              },
+              {
+                "id": "PE02",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo1",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo2",
+                "pcs": 6
+              },
+              {
+                "id": "Mdo3",
+                "pcs": 6
+              },
+              {
+                "id": "Kampf S03",
+                "pcs": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
