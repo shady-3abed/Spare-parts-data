@@ -421,8 +421,7 @@ def dashboard_meta(wb):
         return s
 
     out = {}
-    if 'last_refresh' in found:
-        out['last_refresh'] = iso(found['last_refresh'])
+    out['last_refresh'] = datetime.now().replace(microsecond=0).isoformat()
     if 'last_sync_time' in found:
         out['last_sync_time'] = iso(found['last_sync_time'])
     if 'last_sync_result' in found:
