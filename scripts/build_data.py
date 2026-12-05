@@ -179,9 +179,23 @@ def compute_changelog_entry(new_catalog, prev_catalog, run_date):
             entry['stock_changes'].append({'name': c.get('name'),
                                            'newsap': c.get('newsap'),
                                            'old': os_, 'new': ns})
+    raw_removed = []
     for key, old in old_by_key.items():
         if key not in new_keys:
+            raw_removed.append(old)
+    new_by_vendor = {str(c.get('vendor')).strip().lower(): c for c in new_catalog if c.get('vendor') and str(c.get('vendor')).strip()}
+    new_by_name = {str(c.get('name')).strip().lower(): c for c in new_catalog if c.get('name') and str(c.get('name')).strip()}
+    renamed = []
+    for old in raw_removed:
+        ov = str(old.get('vendor') or '').strip().lower()
+        on = str(old.get('name') or '').strip().lower()
+        match = (ov and new_by_vendor.get(ov)) or (on and new_by_name.get(on))
+        if match:
+            renamed.append({'old_name': old.get('name'), 'old_newsap': old.get('newsap'), 'new_name': match.get('name'), 'new_newsap': match.get('newsap')})
+        else:
             entry['removed'].append(_item_ref(old))
+    if renamed:
+        entry['renamed'] = renamed
     return entry
 
 

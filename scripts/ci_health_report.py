@@ -22,10 +22,13 @@ def load_git_json(rev: str, path: str = "website_data.json"):
 
 
 def item_key(it: dict) -> str:
-    for k in ("newsap", "vendor", "sap", "name"):
-        v = it.get(k)
-        if v is not None and str(v).strip():
-            return f"{k}:{str(v).strip().lower()}"
+    ns = str(it.get("newsap") or "").strip().lower()
+    if ns:
+        return f"newsap:{ns}"
+    nm = str(it.get("name") or "").strip().lower()
+    vd = str(it.get("vendor") or "").strip().lower()
+    if nm or vd:
+        return f"nv:{nm}|{vd}"
     return ""
 
 
@@ -98,11 +101,12 @@ def main():
     if prev_data and prev2_data:
         for k, it in cur_idx.items():
             if k in prev_idx and k in prev2_idx:
-                s0 = prev2_idx[k].get("stock")
-                s1 = prev_idx[k].get("stock")
-                s2 = it.get("stock")
-                if s0 != s1 and s2 == s0:
-                    oscillating.append((it.get("name", k), s0, s1, s2))
+                for fld in ("stock", "ext", "min"):
+                    s0 = prev2_idx[k].get(fld)
+                    s1 = prev_idx[k].get(fld)
+                    s2 = it.get(fld)
+                    if s0 != s1 and s2 == s0:
+                        oscillating.append((f"{it.get('name', k)} [{fld}]", s0, s1, s2))
 
     lines = [
         "## 📊 تقرير صحة البيانات والانحراف (CI Health Report)",
